@@ -1,0 +1,32 @@
+[
+  {
+    "resourceType": "Encounter",
+    "id": "james-enc-001",
+    "subject": {"reference": "Patient/james-wright"},
+    "status": "finished",
+    "class": {"system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit — cardiology"}],
+    "period": {"start": "2021-08-10"},
+    "reasonCode": [{"text": "Atrial fibrillation — initial management"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "james-enc-002",
+    "subject": {"reference": "Patient/james-wright"},
+    "status": "finished",
+    "class": {"system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit — primary care"}],
+    "period": {"start": "2022-01-15"},
+    "reasonCode": [{"text": "Annual physical — vitamin D deficiency found on routine labs"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "james-enc-003",
+    "subject": {"reference": "Patient/james-wright"},
+    "status": "finished",
+    "class": {"system": "http://terminology.hl7.org/CodeSystem/v3-ActCode", "code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit — cardiology follow-up"}],
+    "period": {"start": "2024-02-20"},
+    "reasonCode": [{"text": "AF rate control review — well-controlled on metoprolol"}]
+  }
+]

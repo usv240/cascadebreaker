@@ -1,0 +1,42 @@
+[
+  {
+    "resourceType": "Encounter",
+    "id": "margaret-enc-001",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "finished",
+    "class": {"code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit - hypertension follow-up"}],
+    "period": {"start": "2023-01-20"},
+    "reasonCode": [{"text": "Hypertension management"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "margaret-enc-002",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "finished",
+    "class": {"code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit - edema evaluation"}],
+    "period": {"start": "2023-03-18"},
+    "reasonCode": [{"text": "Bilateral ankle edema"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "margaret-enc-003",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "finished",
+    "class": {"code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit - urinary symptoms"}],
+    "period": {"start": "2023-06-14"},
+    "reasonCode": [{"text": "Urge urinary incontinence"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "margaret-enc-004",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "finished",
+    "class": {"code": "AMB", "display": "ambulatory"},
+    "type": [{"text": "Office visit - cognitive assessment"}],
+    "period": {"start": "2023-10-12"},
+    "reasonCode": [{"text": "Cognitive decline evaluation"}]
+  }
+]

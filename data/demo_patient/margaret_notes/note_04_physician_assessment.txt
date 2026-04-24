@@ -1,0 +1,32 @@
+10/12/2023 - Physician Note
+Author: Dr. Patel, MD
+
+CHIEF COMPLAINT: Cognitive decline per family report.
+
+HISTORY OF PRESENT ILLNESS:
+Margaret Thompson is a 76-year-old female presenting with a 2-3 month history of progressive cognitive decline per family report. Daughter describes increasing forgetfulness, confusion, word-finding difficulty, and two occasions of forgetting the daughter's name. Patient denies significant symptoms but family is clearly concerned.
+
+COGNITIVE ASSESSMENT:
+MMSE score today: 22/30 (mild cognitive impairment range; normal >= 27/30)
+Deficits noted in: delayed recall (2/5), orientation to date (lost 2 points), serial 7s (lost 2 points)
+
+CURRENT MEDICATIONS:
+- Amlodipine 5mg daily (hypertension, since Jan 2023)
+- Furosemide 20mg daily (peripheral edema, since Mar 2023)
+- Oxybutynin 5mg BID (urge urinary incontinence, since Jun 2023)
+
+RELEVANT MEDICATION CONSIDERATION:
+Oxybutynin is a potent anticholinergic agent with an Anticholinergic Cognitive Burden (ACB) score of 3 — the highest risk category. Anticholinergic medications are a well-documented cause of drug-induced cognitive impairment, particularly in patients over 65. The temporal correlation between oxybutynin initiation (June 2023) and onset of cognitive symptoms (approximately August 2023) is noteworthy.
+
+DIFFERENTIAL DIAGNOSIS:
+1. Early Alzheimer's disease
+2. Drug-induced cognitive impairment secondary to anticholinergic medication (oxybutynin)
+3. Other dementia (vascular, Lewy body, frontotemporal — less likely at this stage)
+
+PLAN:
+1. Neurology referral for formal dementia workup and neuropsychological testing
+2. Anticholinergic medication review — question whether oxybutynin discontinuation trial is appropriate before committing to Alzheimer's diagnosis
+3. MRI brain ordered
+4. TSH, B12, folate, CBC, BMP ordered to rule out reversible causes
+
+NOTE: A trial of oxybutynin discontinuation, if clinically appropriate for her urinary symptoms, could help clarify whether cognitive impairment is drug-induced vs. neurodegenerative. This should be discussed with patient and family.

@@ -1,0 +1,54 @@
+[
+  {
+    "resourceType": "MedicationRequest",
+    "id": "robert-med-001",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "5640", "display": "ibuprofen"}],
+      "text": "Ibuprofen 600mg oral tablet"
+    },
+    "authoredOn": "2023-01-15",
+    "reasonCode": [{"text": "Osteoarthritis - lumbar spine and bilateral knee pain"}],
+    "dosageInstruction": [{"text": "600mg three times daily with food"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "robert-med-002",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "40790", "display": "pantoprazole"}],
+      "text": "Pantoprazole 40mg oral tablet"
+    },
+    "authoredOn": "2023-01-15",
+    "reasonCode": [{"text": "Gastrointestinal protection - NSAID-associated dyspepsia"}],
+    "dosageInstruction": [{"text": "40mg once daily before breakfast"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "robert-med-003",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "29046", "display": "lisinopril"}],
+      "text": "Lisinopril 10mg oral tablet"
+    },
+    "authoredOn": "2023-05-10",
+    "reasonCode": [{"text": "Essential hypertension - newly diagnosed"}],
+    "dosageInstruction": [{"text": "10mg once daily in the morning"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "robert-med-004",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "3498", "display": "dextromethorphan"}],
+      "text": "Dextromethorphan 15mg / Guaifenesin 200mg oral tablet"
+    },
+    "authoredOn": "2023-09-20",
+    "reasonCode": [{"text": "Persistent dry cough - possible post-viral"}],
+    "dosageInstruction": [{"text": "15mg every 4-6 hours as needed for cough"}]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "resourceType": "Condition",
+    "id": "robert-cond-001",
+    "subject": {"reference": "Patient/robert-chen"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10", "code": "M47.816", "display": "Spondylosis with radiculopathy, lumbar region"}],
+      "text": "Osteoarthritis - lumbar spine and bilateral knees"
+    },
+    "onsetDateTime": "2022-09-01",
+    "clinicalStatus": {"coding": [{"code": "active"}]},
+    "category": [{"coding": [{"code": "problem-list-item"}]}]
+  },
+  {
+    "resourceType": "Condition",
+    "id": "robert-cond-002",
+    "subject": {"reference": "Patient/robert-chen"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10", "code": "I10", "display": "Essential (primary) hypertension"}],
+      "text": "Essential hypertension"
+    },
+    "onsetDateTime": "2023-05-08",
+    "clinicalStatus": {"coding": [{"code": "active"}]},
+    "category": [{"coding": [{"code": "problem-list-item"}]}]
+  },
+  {
+    "resourceType": "Condition",
+    "id": "robert-cond-003",
+    "subject": {"reference": "Patient/robert-chen"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10", "code": "J06.9", "display": "Acute upper respiratory infection, unspecified"}],
+      "text": "Persistent cough - attributed to post-viral upper respiratory infection"
+    },
+    "onsetDateTime": "2023-09-15",
+    "clinicalStatus": {"coding": [{"code": "active"}]},
+    "category": [{"coding": [{"code": "problem-list-item"}]}]
+  }
+]

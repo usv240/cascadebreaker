@@ -1,0 +1,19 @@
+CLINICAL NOTE — Primary Care
+Date: May 8, 2023
+Author: Dr. Sarah Kim, MD
+Patient: Robert Chen, 65M
+
+CHIEF COMPLAINT: Routine follow-up. Elevated blood pressure at nurse check-in.
+
+HISTORY: Mr. Chen returns for follow-up on his osteoarthritis management. He has been on ibuprofen 600mg TID since January — approximately 4 months. Reports pain is better controlled. BP today: 158/94. Repeat measurement 162/96. He denies headache or chest pain. No prior history of hypertension. No family history of early cardiovascular disease.
+
+ASSESSMENT: Newly diagnosed essential hypertension. BP significantly elevated above previous baseline of 128/82 in January.
+
+NOTE: Patient has been on regular high-dose ibuprofen since January. NSAIDs are known to cause sodium retention and increase blood pressure via prostaglandin inhibition. The temporal relationship between starting ibuprofen and the blood pressure elevation warrants consideration — however, patient has a sedentary lifestyle and weight gain of 4 lbs since last visit, which may also be contributing.
+
+PLAN:
+- Starting lisinopril 10mg daily for blood pressure control.
+- Continue ibuprofen for pain management — patient unwilling to switch given good pain control.
+- Continue pantoprazole.
+- Recheck BP in 4 weeks.
+- Lifestyle counseling: sodium restriction, increased activity.

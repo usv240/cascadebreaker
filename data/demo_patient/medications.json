@@ -1,0 +1,54 @@
+[
+  {
+    "resourceType": "MedicationRequest",
+    "id": "margaret-med-001",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "17767", "display": "amlodipine"}],
+      "text": "Amlodipine 5mg oral tablet"
+    },
+    "authoredOn": "2023-01-20",
+    "reasonCode": [{"text": "Essential hypertension"}],
+    "dosageInstruction": [{"text": "5mg once daily by mouth"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "margaret-med-002",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "4603", "display": "furosemide"}],
+      "text": "Furosemide 20mg oral tablet"
+    },
+    "authoredOn": "2023-03-18",
+    "reasonCode": [{"text": "Peripheral edema / ankle swelling"}],
+    "dosageInstruction": [{"text": "20mg once daily by mouth"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "margaret-med-003",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "6813", "display": "oxybutynin"}],
+      "text": "Oxybutynin 5mg oral tablet"
+    },
+    "authoredOn": "2023-06-14",
+    "reasonCode": [{"text": "Urge urinary incontinence"}],
+    "dosageInstruction": [{"text": "5mg twice daily by mouth"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "margaret-med-004",
+    "subject": {"reference": "Patient/margaret-001"},
+    "status": "active",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "135447", "display": "donepezil"}],
+      "text": "Donepezil 5mg oral tablet"
+    },
+    "authoredOn": "2023-11-05",
+    "reasonCode": [{"text": "Alzheimer's disease, early stage"}],
+    "dosageInstruction": [{"text": "5mg once daily at bedtime"}]
+  }
+]

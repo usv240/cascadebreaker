@@ -1,0 +1,1011 @@
+{
+  "resourceType": "Bundle",
+  "type": "batch",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "robert-chen",
+        "name": [
+          {
+            "family": "Chen",
+            "given": [
+              "Robert"
+            ],
+            "text": "Robert Chen",
+            "use": "official"
+          }
+        ],
+        "birthDate": "1957-08-22",
+        "gender": "male"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Patient/robert-chen"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "robert-med-001",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "5640",
+              "display": "ibuprofen"
+            }
+          ],
+          "text": "Ibuprofen 600mg oral tablet"
+        },
+        "authoredOn": "2023-01-15",
+        "reasonCode": [
+          {
+            "text": "Osteoarthritis - lumbar spine and bilateral knee pain"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "600mg three times daily with food"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/robert-med-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "robert-med-002",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "40790",
+              "display": "pantoprazole"
+            }
+          ],
+          "text": "Pantoprazole 40mg oral tablet"
+        },
+        "authoredOn": "2023-01-15",
+        "reasonCode": [
+          {
+            "text": "Gastrointestinal protection - NSAID-associated dyspepsia"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "40mg once daily before breakfast"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/robert-med-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "robert-med-003",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "29046",
+              "display": "lisinopril"
+            }
+          ],
+          "text": "Lisinopril 10mg oral tablet"
+        },
+        "authoredOn": "2023-05-10",
+        "reasonCode": [
+          {
+            "text": "Essential hypertension - newly diagnosed"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "10mg once daily in the morning"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/robert-med-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "robert-med-004",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "3498",
+              "display": "dextromethorphan"
+            }
+          ],
+          "text": "Dextromethorphan 15mg / Guaifenesin 200mg oral tablet"
+        },
+        "authoredOn": "2023-09-20",
+        "reasonCode": [
+          {
+            "text": "Persistent dry cough - possible post-viral"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "15mg every 4-6 hours as needed for cough"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/robert-med-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "robert-cond-001",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M47.816",
+              "display": "Spondylosis with radiculopathy, lumbar region"
+            }
+          ],
+          "text": "Osteoarthritis - lumbar spine and bilateral knees"
+        },
+        "onsetDateTime": "2022-09-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/robert-cond-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "robert-cond-002",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10",
+              "display": "Essential (primary) hypertension"
+            }
+          ],
+          "text": "Essential hypertension"
+        },
+        "onsetDateTime": "2023-05-08",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/robert-cond-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "robert-cond-003",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J06.9",
+              "display": "Acute upper respiratory infection, unspecified"
+            }
+          ],
+          "text": "Persistent cough - attributed to post-viral URI"
+        },
+        "onsetDateTime": "2023-09-15",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/robert-cond-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "robert-enc-001",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "type": [
+          {
+            "text": "Office visit - primary care"
+          }
+        ],
+        "period": {
+          "start": "2023-01-15"
+        },
+        "reasonCode": [
+          {
+            "text": "Back pain and knee pain follow-up"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/robert-enc-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "robert-enc-002",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "type": [
+          {
+            "text": "Office visit - primary care"
+          }
+        ],
+        "period": {
+          "start": "2023-05-08"
+        },
+        "reasonCode": [
+          {
+            "text": "Routine follow-up - elevated blood pressure noted"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/robert-enc-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "robert-enc-003",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "type": [
+          {
+            "text": "Office visit - primary care"
+          }
+        ],
+        "period": {
+          "start": "2023-09-20"
+        },
+        "reasonCode": [
+          {
+            "text": "Persistent cough x 6 weeks"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/robert-enc-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "robert-enc-004",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "type": [
+          {
+            "text": "Office visit - primary care"
+          }
+        ],
+        "period": {
+          "start": "2023-12-05"
+        },
+        "reasonCode": [
+          {
+            "text": "Medication review and cascade assessment"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/robert-enc-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-001",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2022-11-10",
+        "valueQuantity": {
+          "value": 0.9,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "N",
+                "display": "Normal",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-002",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "effectiveDateTime": "2022-11-10",
+        "valueQuantity": {
+          "value": 4.0,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "N",
+                "display": "Normal",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-003",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2023-04-18",
+        "valueQuantity": {
+          "value": 1.1,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "N",
+                "display": "Normal",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-004",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "55284-4",
+              "display": "Blood pressure systolic and diastolic"
+            }
+          ],
+          "text": "Blood Pressure"
+        },
+        "effectiveDateTime": "2023-04-18",
+        "valueQuantity": {
+          "value": 148,
+          "unit": "mmHg"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-005",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2023-08-22",
+        "valueQuantity": {
+          "value": 1.4,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-005"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-006",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "effectiveDateTime": "2023-08-22",
+        "valueQuantity": {
+          "value": 5.1,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-006"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-007",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "55284-4",
+              "display": "Blood pressure systolic and diastolic"
+            }
+          ],
+          "text": "Blood Pressure"
+        },
+        "effectiveDateTime": "2023-12-05",
+        "valueQuantity": {
+          "value": 144,
+          "unit": "mmHg"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-007"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "robert-lab-008",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2023-12-05",
+        "valueQuantity": {
+          "value": 1.5,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/robert-lab-008"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "robert-doc-001",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "date": "2023-01-15T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Sarah Kim MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "Q0xJTklDQUwgTk9URSDigJQgUHJpbWFyeSBDYXJlCkRhdGU6IEphbnVhcnkgMTUsIDIwMjMKQXV0aG9yOiBEci4gU2FyYWggS2ltLCBNRApQYXRpZW50OiBSb2JlcnQgQ2hlbiwgNjVNCgpDSElFRiBDT01QTEFJTlQ6IFdvcnNlbmluZyBsb3dlciBiYWNrIHBhaW4gYW5kIGJpbGF0ZXJhbCBrbmVlIHBhaW4geCAzIG1vbnRocy4KCkhJU1RPUlk6IE1yLiBDaGVuIGlzIGEgNjUteWVhci1vbGQgbWFsZSB3aXRoIGEgaGlzdG9yeSBvZiBvc3Rlb2FydGhyaXRpcyBwcmVzZW50aW5nIHdpdGggcHJvZ3Jlc3NpdmUgbHVtYmFyIHNwaW5lIHBhaW4gYW5kIGJpbGF0ZXJhbCBrbmVlIHBhaW4uIFBhaW4gcmF0ZWQgNi8xMCBhdCByZXN0LCA4LzEwIHdpdGggYWN0aXZpdHkuIE92ZXItdGhlLWNvdW50ZXIgYWNldGFtaW5vcGhlbiBubyBsb25nZXIgcHJvdmlkaW5nIHJlbGllZi4gTm8gcHJpb3IgTlNBSUQgdXNlLgoKQVNTRVNTTUVOVDogT3N0ZW9hcnRocml0aXMgd2l0aCBpbmFkZXF1YXRlIHBhaW4gY29udHJvbCBvbiBhY2V0YW1pbm9waGVuLgoKUExBTjoKLSBTdGFydGluZyBpYnVwcm9mZW4gNjAwbWcgVElEIHdpdGggZm9vZCBmb3IgaW1wcm92ZWQgYW50aS1pbmZsYW1tYXRvcnkgZWZmZWN0LgotIEFkZGluZyBwYW50b3ByYXpvbGUgNDBtZyBkYWlseSBmb3IgR0kgcHJvdGVjdGlvbiBnaXZlbiBhbnRpY2lwYXRlZCBsb25nLXRlcm0gTlNBSUQgdXNlLgotIFBhdGllbnQgY291bnNlbGVkIG9uIE5TQUlEIHJpc2tzIGluY2x1ZGluZyBHSSBhbmQgY2FyZGlvdmFzY3VsYXIgZWZmZWN0cy4KLSBGb2xsb3cgdXAgaW4gMyBtb250aHMgb3Igc29vbmVyIGlmIHN5bXB0b21zIHdvcnNlbi4KLSBCYXNlbGluZSBCUCB0b2RheTogMTI4LzgyLiBXaXRoaW4gbm9ybWFsIGxpbWl0cy4KLSBObyBjdXJyZW50IGFudGloeXBlcnRlbnNpdmUgbWVkaWNhdGlvbnMuCg=="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/robert-doc-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "robert-doc-002",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "date": "2023-05-08T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Sarah Kim MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "Q0xJTklDQUwgTk9URSDigJQgUHJpbWFyeSBDYXJlCkRhdGU6IE1heSA4LCAyMDIzCkF1dGhvcjogRHIuIFNhcmFoIEtpbSwgTUQKUGF0aWVudDogUm9iZXJ0IENoZW4sIDY1TQoKQ0hJRUYgQ09NUExBSU5UOiBSb3V0aW5lIGZvbGxvdy11cC4gRWxldmF0ZWQgYmxvb2QgcHJlc3N1cmUgYXQgbnVyc2UgY2hlY2staW4uCgpISVNUT1JZOiBNci4gQ2hlbiByZXR1cm5zIGZvciBmb2xsb3ctdXAgb24gaGlzIG9zdGVvYXJ0aHJpdGlzIG1hbmFnZW1lbnQuIEhlIGhhcyBiZWVuIG9uIGlidXByb2ZlbiA2MDBtZyBUSUQgc2luY2UgSmFudWFyeSDigJQgYXBwcm94aW1hdGVseSA0IG1vbnRocy4gUmVwb3J0cyBwYWluIGlzIGJldHRlciBjb250cm9sbGVkLiBCUCB0b2RheTogMTU4Lzk0LiBSZXBlYXQgbWVhc3VyZW1lbnQgMTYyLzk2LiBIZSBkZW5pZXMgaGVhZGFjaGUgb3IgY2hlc3QgcGFpbi4gTm8gcHJpb3IgaGlzdG9yeSBvZiBoeXBlcnRlbnNpb24uIE5vIGZhbWlseSBoaXN0b3J5IG9mIGVhcmx5IGNhcmRpb3Zhc2N1bGFyIGRpc2Vhc2UuCgpBU1NFU1NNRU5UOiBOZXdseSBkaWFnbm9zZWQgZXNzZW50aWFsIGh5cGVydGVuc2lvbi4gQlAgc2lnbmlmaWNhbnRseSBlbGV2YXRlZCBhYm92ZSBwcmV2aW91cyBiYXNlbGluZSBvZiAxMjgvODIgaW4gSmFudWFyeS4KCk5PVEU6IFBhdGllbnQgaGFzIGJlZW4gb24gcmVndWxhciBoaWdoLWRvc2UgaWJ1cHJvZmVuIHNpbmNlIEphbnVhcnkuIE5TQUlEcyBhcmUga25vd24gdG8gY2F1c2Ugc29kaXVtIHJldGVudGlvbiBhbmQgaW5jcmVhc2UgYmxvb2QgcHJlc3N1cmUgdmlhIHByb3N0YWdsYW5kaW4gaW5oaWJpdGlvbi4gVGhlIHRlbXBvcmFsIHJlbGF0aW9uc2hpcCBiZXR3ZWVuIHN0YXJ0aW5nIGlidXByb2ZlbiBhbmQgdGhlIGJsb29kIHByZXNzdXJlIGVsZXZhdGlvbiB3YXJyYW50cyBjb25zaWRlcmF0aW9uIOKAlCBob3dldmVyLCBwYXRpZW50IGhhcyBhIHNlZGVudGFyeSBsaWZlc3R5bGUgYW5kIHdlaWdodCBnYWluIG9mIDQgbGJzIHNpbmNlIGxhc3QgdmlzaXQsIHdoaWNoIG1heSBhbHNvIGJlIGNvbnRyaWJ1dGluZy4KClBMQU46Ci0gU3RhcnRpbmcgbGlzaW5vcHJpbCAxMG1nIGRhaWx5IGZvciBibG9vZCBwcmVzc3VyZSBjb250cm9sLgotIENvbnRpbnVlIGlidXByb2ZlbiBmb3IgcGFpbiBtYW5hZ2VtZW50IOKAlCBwYXRpZW50IHVud2lsbGluZyB0byBzd2l0Y2ggZ2l2ZW4gZ29vZCBwYWluIGNvbnRyb2wuCi0gQ29udGludWUgcGFudG9wcmF6b2xlLgotIFJlY2hlY2sgQlAgaW4gNCB3ZWVrcy4KLSBMaWZlc3R5bGUgY291bnNlbGluZzogc29kaXVtIHJlc3RyaWN0aW9uLCBpbmNyZWFzZWQgYWN0aXZpdHkuCg=="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/robert-doc-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "robert-doc-003",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "date": "2023-09-20T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Sarah Kim MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "Q0xJTklDQUwgTk9URSDigJQgUHJpbWFyeSBDYXJlCkRhdGU6IFNlcHRlbWJlciAyMCwgMjAyMwpBdXRob3I6IERyLiBTYXJhaCBLaW0sIE1EClBhdGllbnQ6IFJvYmVydCBDaGVuLCA2NU0KCkNISUVGIENPTVBMQUlOVDogUGVyc2lzdGVudCBkcnkgY291Z2ggeCA2IHdlZWtzLgoKSElTVE9SWTogTXIuIENoZW4gcHJlc2VudHMgd2l0aCBhIHBlcnNpc3RlbnQgZHJ5LCBoYWNraW5nIGNvdWdoIHRoYXQgYmVnYW4gYXBwcm94aW1hdGVseSA2IHdlZWtzIGFnby4gSGUgZGVzY3JpYmVzIGl0IGFzIGEgdGlja2xpbmcgc2Vuc2F0aW9uIGluIHRoZSB0aHJvYXQsIHdvcnNlIGF0IG5pZ2h0IGFuZCB3aGVuIGx5aW5nIGRvd24uIE5vIGZldmVyLCBubyBzcHV0dW0gcHJvZHVjdGlvbiwgbm8gd2hlZXppbmcuIEhlIGhhZCBhIG1pbGQgY29sZCBhYm91dCA3IHdlZWtzIGFnbyBhbmQgYmVsaWV2ZXMgdGhlIGNvdWdoIGhhcyBwZXJzaXN0ZWQgc2luY2UuIEhlIGhhcyBiZWVuIG9uIGxpc2lub3ByaWwgMTBtZyBzaW5jZSBNYXkgMjAyMyBmb3IgaHlwZXJ0ZW5zaW9uIOKAlCBub3cgYXBwcm94aW1hdGVseSA0IG1vbnRocy4KClJFVklFVyBPRiBTWVNURU1TOiBObyBzaG9ydG5lc3Mgb2YgYnJlYXRoLiBObyBjaGVzdCBwYWluLiBObyBoZW1vcHR5c2lzLiBCUCB3ZWxsLWNvbnRyb2xsZWQgYXQgMTM2Lzg0LgoKQVNTRVNTTUVOVDogUGVyc2lzdGVudCBkcnkgY291Z2guIE1vc3QgbGlrZWx5IGV0aW9sb2d5IGlzIHBvc3QtdmlyYWwgdXBwZXIgcmVzcGlyYXRvcnkgaW5mZWN0aW9uLiBBQ0UgaW5oaWJpdG9yLWluZHVjZWQgY291Z2ggY29uc2lkZXJlZCBidXQgcGF0aWVudCBzdGFydGVkIGxpc2lub3ByaWwgNCBtb250aHMgYWdvIOKAlCBjb3VnaCBvbmx5IHN0YXJ0ZWQgNiB3ZWVrcyBhZ28sIHdoaWNoIGlzIGEgc29tZXdoYXQgZGVsYXllZCBvbnNldCAodGhvdWdoIEFDRSBpbmhpYml0b3IgY291Z2ggY2FuIGJlZ2luIG1vbnRocyBhZnRlciBpbml0aWF0aW9uKS4KClBMQU46Ci0gU3RhcnRpbmcgZGV4dHJvbWV0aG9ycGhhbi9ndWFpZmVuZXNpbiBmb3IgY291Z2ggc3VwcHJlc3Npb24uCi0gSWYgY291Z2ggbm90IHJlc29sdmVkIGluIDQgd2Vla3MsIHdpbGwgcmVjb25zaWRlciBsaXNpbm9wcmlsIGFzIGV0aW9sb2d5IGFuZCBkaXNjdXNzIHN3aXRjaGluZyB0byBBUkIgKGxvc2FydGFuKS4KLSBDb250aW51ZSBhbGwgY3VycmVudCBtZWRpY2F0aW9ucy4KCk5PVEUgRk9SIENIQVJUOiBBQ0UgaW5oaWJpdG9yLWluZHVjZWQgY291Z2ggaXMgYSBjbGFzcyBlZmZlY3Qgb2NjdXJyaW5nIGluIDUtMjAlIG9mIHBhdGllbnRzLCBtb3JlIGNvbW1vbiBpbiBBc2lhbiBwYXRpZW50cy4gR2l2ZW4gTXIuIENoZW4ncyBldGhuaWNpdHksIEFDRSBpbmhpYml0b3IgY291Z2ggc2hvdWxkIHJlbWFpbiBoaWdoIG9uIHRoZSBkaWZmZXJlbnRpYWwgaWYgY291Z2ggcGVyc2lzdHMuCg=="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/robert-doc-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "robert-doc-004",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/robert-chen"
+        },
+        "date": "2023-12-05T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Sarah Kim MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "Q0xJTklDQUwgTk9URSDigJQgUHJpbWFyeSBDYXJlCkRhdGU6IERlY2VtYmVyIDUsIDIwMjMKQXV0aG9yOiBEci4gU2FyYWggS2ltLCBNRApQYXRpZW50OiBSb2JlcnQgQ2hlbiwgNjVNCgpDSElFRiBDT01QTEFJTlQ6IE1lZGljYXRpb24gcmV2aWV3IGFuZCBjb3VnaCBmb2xsb3ctdXAuCgpISVNUT1JZOiBNci4gQ2hlbiByZXR1cm5zIGZvciBtZWRpY2F0aW9uIHJldmlldy4gSGUgaGFzIG5vdyBiZWVuIG9uIGlidXByb2ZlbiA2MDBtZyBUSUQgZm9yIDExIG1vbnRocywgcGFudG9wcmF6b2xlIDQwbWcgZm9yIDExIG1vbnRocywgbGlzaW5vcHJpbCAxMG1nIGZvciA3IG1vbnRocywgYW5kIGRleHRyb21ldGhvcnBoYW4vZ3VhaWZlbmVzaW4gUFJOIGZvciBjb3VnaCB4IDIuNSBtb250aHMuIEhlIHJlcG9ydHMgdGhlIGNvdWdoIGhhcyBub3QgcmVzb2x2ZWQg4oCUIHN0aWxsIHByZXNlbnQgZGFpbHksIGVzcGVjaWFsbHkgYXQgbmlnaHQuIEhlIGhhcyBiZWVuIHVzaW5nIHRoZSBjb3VnaCBtZWRpY2F0aW9uIGFsbW9zdCBldmVyeSBkYXkuCgpCUCB0b2RheTogMTQ0Lzg4IOKAlCBzdGlsbCBhYm92ZSB0YXJnZXQgZGVzcGl0ZSBsaXNpbm9wcmlsLiBDb25zaWRlcmluZyBkb3NlIGluY3JlYXNlIG9yIGFkZGluZyBzZWNvbmQgYWdlbnQuCgpBU1NFU1NNRU5UOgoxLiBQZXJzaXN0ZW50IGNvdWdoIOKAlCBpbmFkZXF1YXRlIHJlc3BvbnNlIHRvIGRleHRyb21ldGhvcnBoYW4uIEFDRSBpbmhpYml0b3IgY291Z2ggbm93IG1vcmUgbGlrZWx5IGdpdmVuIGZhaWx1cmUgb2YgY291Z2ggc3VwcHJlc3NhbnQgdG8gcmVzb2x2ZSBzeW1wdG9tcy4gTmVlZCB0byBkaXNjdXNzIGxpc2lub3ByaWwgc3dpdGNoIHRvIEFSQi4KMi4gQmxvb2QgcHJlc3N1cmUgbm90IGF0IGdvYWwgb24gbGlzaW5vcHJpbCAxMG1nLiBOb3RlOiBjb250aW51ZWQgdXNlIG9mIGhpZ2gtZG9zZSBpYnVwcm9mZW4gKE5TQUlEcykgaXMga25vd24gdG8gcmVkdWNlIHRoZSBlZmZpY2FjeSBvZiBBQ0UgaW5oaWJpdG9ycyBhbmQgb3RoZXIgYW50aWh5cGVydGVuc2l2ZXMgdmlhIHByb3N0YWdsYW5kaW4tbWVkaWF0ZWQgbWVjaGFuaXNtcy4gVGhlIGlidXByb2ZlbiBtYXkgYmUgYmx1bnRpbmcgdGhlIGFudGloeXBlcnRlbnNpdmUgZWZmZWN0IG9mIGxpc2lub3ByaWwuCjMuIFBhdGllbnQgb24gNCBtZWRpY2F0aW9ucy4gVGhyZWUgb2YgdGhlbSAobGlzaW5vcHJpbCwgcGFudG9wcmF6b2xlLCBkZXh0cm9tZXRob3JwaGFuKSBhcmUgdHJlYXRpbmcgY29uZGl0aW9ucyB0aGF0IG1heSBiZSBkaXJlY3RseSByZWxhdGVkIHRvIHRoZSBpYnVwcm9mZW4uCgpQTEFOOgotIFN3aXRjaGluZyBsaXNpbm9wcmlsIHRvIGxvc2FydGFuIDUwbWcgdG8gYWRkcmVzcyBsaWtlbHkgQUNFIGluaGliaXRvciBjb3VnaC4KLSBEaXNjdXNzIHJlZHVjaW5nIGlidXByb2ZlbiBkb3NlIG9yIHN3aXRjaGluZyB0byB0b3BpY2FsIGRpY2xvZmVuYWMgZ2VsIHRvIHJlZHVjZSBzeXN0ZW1pYyBjYXJkaW92YXNjdWxhciBhbmQgQlAgZWZmZWN0cy4KLSBDb250aW51ZSBwYW50b3ByYXpvbGUgZm9yIG5vdy4KLSBSZWNoZWNrIEJQIGluIDYgd2Vla3MgYWZ0ZXIgc3dpdGNoIHRvIGxvc2FydGFuLgo="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/robert-doc-004"
+      }
+    }
+  ]
+}

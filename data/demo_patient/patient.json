@@ -1,0 +1,9 @@
+[
+  {
+    "resourceType": "Patient",
+    "id": "margaret-001",
+    "name": [{"family": "Thompson", "given": ["Margaret"], "text": "Margaret Thompson"}],
+    "birthDate": "1947-04-15",
+    "gender": "female"
+  }
+]

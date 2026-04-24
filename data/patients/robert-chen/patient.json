@@ -1,0 +1,9 @@
+[
+  {
+    "resourceType": "Patient",
+    "id": "robert-chen",
+    "name": [{"family": "Chen", "given": ["Robert"], "text": "Robert Chen"}],
+    "birthDate": "1957-08-22",
+    "gender": "male"
+  }
+]

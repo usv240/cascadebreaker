@@ -1,0 +1,38 @@
+[
+  {
+    "resourceType": "Condition",
+    "id": "margaret-cond-001",
+    "subject": {"reference": "Patient/margaret-001"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10", "code": "I10", "display": "Essential (primary) hypertension"}],
+      "text": "Essential hypertension"
+    },
+    "onsetDateTime": "2023-01-15",
+    "clinicalStatus": {"coding": [{"code": "active"}]},
+    "category": [{"coding": [{"code": "problem-list-item"}]}]
+  },
+  {
+    "resourceType": "Condition",
+    "id": "margaret-cond-002",
+    "subject": {"reference": "Patient/margaret-001"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10", "code": "N39.41", "display": "Urge incontinence"}],
+      "text": "Urge urinary incontinence"
+    },
+    "onsetDateTime": "2023-06-10",
+    "clinicalStatus": {"coding": [{"code": "active"}]},
+    "category": [{"coding": [{"code": "problem-list-item"}]}]
+  },
+  {
+    "resourceType": "Condition",
+    "id": "margaret-cond-003",
+    "subject": {"reference": "Patient/margaret-001"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10", "code": "G30.0", "display": "Alzheimer disease with early onset"}],
+      "text": "Alzheimer's disease, early stage"
+    },
+    "onsetDateTime": "2023-11-01",
+    "clinicalStatus": {"coding": [{"code": "active"}]},
+    "category": [{"coding": [{"code": "problem-list-item"}]}]
+  }
+]

@@ -1,0 +1,19 @@
+CLINICAL NOTE — Primary Care
+Date: September 20, 2023
+Author: Dr. Sarah Kim, MD
+Patient: Robert Chen, 65M
+
+CHIEF COMPLAINT: Persistent dry cough x 6 weeks.
+
+HISTORY: Mr. Chen presents with a persistent dry, hacking cough that began approximately 6 weeks ago. He describes it as a tickling sensation in the throat, worse at night and when lying down. No fever, no sputum production, no wheezing. He had a mild cold about 7 weeks ago and believes the cough has persisted since. He has been on lisinopril 10mg since May 2023 for hypertension — now approximately 4 months.
+
+REVIEW OF SYSTEMS: No shortness of breath. No chest pain. No hemoptysis. BP well-controlled at 136/84.
+
+ASSESSMENT: Persistent dry cough. Most likely etiology is post-viral upper respiratory infection. ACE inhibitor-induced cough considered but patient started lisinopril 4 months ago — cough only started 6 weeks ago, which is a somewhat delayed onset (though ACE inhibitor cough can begin months after initiation).
+
+PLAN:
+- Starting dextromethorphan/guaifenesin for cough suppression.
+- If cough not resolved in 4 weeks, will reconsider lisinopril as etiology and discuss switching to ARB (losartan).
+- Continue all current medications.
+
+NOTE FOR CHART: ACE inhibitor-induced cough is a class effect occurring in 5-20% of patients, more common in Asian patients. Given Mr. Chen's ethnicity, ACE inhibitor cough should remain high on the differential if cough persists.

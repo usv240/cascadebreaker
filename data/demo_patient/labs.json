@@ -1,0 +1,82 @@
+[
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-001",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2823-3", "display": "Potassium [Moles/volume] in Serum or Plasma"}], "text": "Potassium"},
+    "effectiveDateTime": "2023-01-20",
+    "valueQuantity": {"value": 4.1, "unit": "mmol/L"},
+    "interpretation": [{"coding": [{"code": "N", "display": "Normal"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-002",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2160-0", "display": "Creatinine [Mass/volume] in Serum or Plasma"}], "text": "Creatinine"},
+    "effectiveDateTime": "2023-01-20",
+    "valueQuantity": {"value": 0.8, "unit": "mg/dL"},
+    "interpretation": [{"coding": [{"code": "N", "display": "Normal"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-003",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2823-3", "display": "Potassium [Moles/volume] in Serum or Plasma"}], "text": "Potassium"},
+    "effectiveDateTime": "2023-05-12",
+    "valueQuantity": {"value": 3.3, "unit": "mmol/L"},
+    "interpretation": [{"coding": [{"code": "L", "display": "Low"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-004",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2951-2", "display": "Sodium [Moles/volume] in Serum or Plasma"}], "text": "Sodium"},
+    "effectiveDateTime": "2023-05-12",
+    "valueQuantity": {"value": 138, "unit": "mmol/L"},
+    "interpretation": [{"coding": [{"code": "N", "display": "Normal"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-005",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2823-3", "display": "Potassium [Moles/volume] in Serum or Plasma"}], "text": "Potassium"},
+    "effectiveDateTime": "2023-09-08",
+    "valueQuantity": {"value": 3.1, "unit": "mmol/L"},
+    "interpretation": [{"coding": [{"code": "L", "display": "Low"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-006",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2160-0", "display": "Creatinine [Mass/volume] in Serum or Plasma"}], "text": "Creatinine"},
+    "effectiveDateTime": "2023-09-08",
+    "valueQuantity": {"value": 1.2, "unit": "mg/dL"},
+    "interpretation": [{"coding": [{"code": "H", "display": "High"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-007",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "72107-6", "display": "Mini-Mental State Examination [MMSE]"}], "text": "MMSE Cognitive Screen"},
+    "effectiveDateTime": "2023-10-12",
+    "valueQuantity": {"value": 22, "unit": "/30"},
+    "interpretation": [{"coding": [{"code": "L", "display": "Below normal — cognitive impairment range"}]}]
+  },
+  {
+    "resourceType": "Observation",
+    "id": "margaret-lab-008",
+    "subject": {"reference": "Patient/margaret-001"},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/observation-category", "code": "laboratory"}]}],
+    "code": {"coding": [{"system": "http://loinc.org", "code": "2951-2", "display": "Sodium [Moles/volume] in Serum or Plasma"}], "text": "Sodium"},
+    "effectiveDateTime": "2023-10-12",
+    "valueQuantity": {"value": 134, "unit": "mmol/L"},
+    "interpretation": [{"coding": [{"code": "L", "display": "Low"}]}]
+  }
+]

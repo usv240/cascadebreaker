@@ -1,0 +1,55 @@
+# ─── Secrets — never commit ──────────────────────────────────────────────────
+.env
+*.env
+.streamlit/secrets.toml
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.venv/
+*.egg
+
+# ─── Logs — contain patient data from live runs ──────────────────────────────
+logs/
+!logs/.gitkeep
+
+# ─── Test reports — generated at runtime ────────────────────────────────────
+tests/reports/
+
+# ─── ngrok artifacts ─────────────────────────────────────────────────────────
+null
+ngrok.log
+ngrok.yml
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ─── Jupyter ─────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── Coverage ────────────────────────────────────────────────────────────────
+.coverage
+htmlcov/
+coverage.xml

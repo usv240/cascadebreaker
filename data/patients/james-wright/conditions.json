@@ -1,0 +1,28 @@
+[
+  {
+    "resourceType": "Condition",
+    "id": "james-cond-001",
+    "subject": {"reference": "Patient/james-wright"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10-cm", "code": "I48.0", "display": "Paroxysmal atrial fibrillation"}],
+      "text": "Paroxysmal atrial fibrillation"
+    },
+    "onsetDateTime": "2021-07-22",
+    "clinicalStatus": {"coding": [{"system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active", "display": "Active"}]},
+    "verificationStatus": {"coding": [{"system": "http://terminology.hl7.org/CodeSystem/condition-ver-status", "code": "confirmed", "display": "Confirmed"}]},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/condition-category", "code": "problem-list-item", "display": "Problem List Item"}]}]
+  },
+  {
+    "resourceType": "Condition",
+    "id": "james-cond-002",
+    "subject": {"reference": "Patient/james-wright"},
+    "code": {
+      "coding": [{"system": "http://hl7.org/fhir/sid/icd-10-cm", "code": "E55.9", "display": "Vitamin D deficiency, unspecified"}],
+      "text": "Vitamin D deficiency"
+    },
+    "onsetDateTime": "2022-01-10",
+    "clinicalStatus": {"coding": [{"system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active", "display": "Active"}]},
+    "verificationStatus": {"coding": [{"system": "http://terminology.hl7.org/CodeSystem/condition-ver-status", "code": "confirmed", "display": "Confirmed"}]},
+    "category": [{"coding": [{"system": "http://terminology.hl7.org/CodeSystem/condition-category", "code": "problem-list-item", "display": "Problem List Item"}]}]
+  }
+]

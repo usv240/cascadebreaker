@@ -1,0 +1,1011 @@
+{
+  "resourceType": "Bundle",
+  "type": "batch",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "margaret-001",
+        "name": [
+          {
+            "family": "Thompson",
+            "given": [
+              "Margaret"
+            ],
+            "text": "Margaret Thompson",
+            "use": "official"
+          }
+        ],
+        "birthDate": "1947-04-15",
+        "gender": "female"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Patient/margaret-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "margaret-med-001",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "17767",
+              "display": "amlodipine"
+            }
+          ],
+          "text": "Amlodipine 5mg oral tablet"
+        },
+        "authoredOn": "2023-01-20",
+        "reasonCode": [
+          {
+            "text": "Essential hypertension"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "5mg once daily by mouth"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/margaret-med-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "margaret-med-002",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "4603",
+              "display": "furosemide"
+            }
+          ],
+          "text": "Furosemide 20mg oral tablet"
+        },
+        "authoredOn": "2023-03-18",
+        "reasonCode": [
+          {
+            "text": "Peripheral edema / ankle swelling"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "20mg once daily by mouth"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/margaret-med-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "margaret-med-003",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "6813",
+              "display": "oxybutynin"
+            }
+          ],
+          "text": "Oxybutynin 5mg oral tablet"
+        },
+        "authoredOn": "2023-06-14",
+        "reasonCode": [
+          {
+            "text": "Urge urinary incontinence"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "5mg twice daily by mouth"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/margaret-med-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "margaret-med-004",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "135447",
+              "display": "donepezil"
+            }
+          ],
+          "text": "Donepezil 5mg oral tablet"
+        },
+        "authoredOn": "2023-11-05",
+        "reasonCode": [
+          {
+            "text": "Alzheimer's disease, early stage"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "5mg once daily at bedtime"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/margaret-med-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "margaret-cond-001",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10",
+              "display": "Essential (primary) hypertension"
+            }
+          ],
+          "text": "Essential hypertension"
+        },
+        "onsetDateTime": "2023-01-15",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/margaret-cond-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "margaret-cond-002",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "N39.41",
+              "display": "Urge incontinence"
+            }
+          ],
+          "text": "Urge urinary incontinence"
+        },
+        "onsetDateTime": "2023-06-10",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/margaret-cond-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "margaret-cond-003",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "G30.0",
+              "display": "Alzheimer disease with early onset"
+            }
+          ],
+          "text": "Alzheimer's disease, early stage"
+        },
+        "onsetDateTime": "2023-11-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/margaret-cond-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "margaret-enc-001",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "type": [
+          {
+            "text": "Office visit - hypertension follow-up"
+          }
+        ],
+        "period": {
+          "start": "2023-01-20"
+        },
+        "reasonCode": [
+          {
+            "text": "Hypertension management"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/margaret-enc-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "margaret-enc-002",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "type": [
+          {
+            "text": "Office visit - edema evaluation"
+          }
+        ],
+        "period": {
+          "start": "2023-03-18"
+        },
+        "reasonCode": [
+          {
+            "text": "Bilateral ankle edema"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/margaret-enc-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "margaret-enc-003",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "type": [
+          {
+            "text": "Office visit - urinary symptoms"
+          }
+        ],
+        "period": {
+          "start": "2023-06-14"
+        },
+        "reasonCode": [
+          {
+            "text": "Urge urinary incontinence"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/margaret-enc-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "margaret-enc-004",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "type": [
+          {
+            "text": "Office visit - cognitive assessment"
+          }
+        ],
+        "period": {
+          "start": "2023-10-12"
+        },
+        "reasonCode": [
+          {
+            "text": "Cognitive decline evaluation"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/margaret-enc-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-001",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "effectiveDateTime": "2023-01-20",
+        "valueQuantity": {
+          "value": 4.1,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "N",
+                "display": "Normal",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-002",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2023-01-20",
+        "valueQuantity": {
+          "value": 0.8,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "N",
+                "display": "Normal",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-003",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "effectiveDateTime": "2023-05-12",
+        "valueQuantity": {
+          "value": 3.3,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-004",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2951-2",
+              "display": "Sodium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Sodium"
+        },
+        "effectiveDateTime": "2023-05-12",
+        "valueQuantity": {
+          "value": 138,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "N",
+                "display": "Normal",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-005",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Potassium"
+        },
+        "effectiveDateTime": "2023-09-08",
+        "valueQuantity": {
+          "value": 3.1,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-005"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-006",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2023-09-08",
+        "valueQuantity": {
+          "value": 1.2,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "H",
+                "display": "High",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-006"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-007",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72107-6",
+              "display": "Mini-Mental State Examination [MMSE]"
+            }
+          ],
+          "text": "MMSE Cognitive Screen"
+        },
+        "effectiveDateTime": "2023-10-12",
+        "valueQuantity": {
+          "value": 22,
+          "unit": "/30"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "L",
+                "display": "Below normal \u00e2\u20ac\u201d cognitive impairment range",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-007"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "margaret-lab-008",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2951-2",
+              "display": "Sodium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Sodium"
+        },
+        "effectiveDateTime": "2023-10-12",
+        "valueQuantity": {
+          "value": 134,
+          "unit": "mmol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "code": "L",
+                "display": "Low",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation"
+              }
+            ]
+          }
+        ],
+        "status": "final"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/margaret-lab-008"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "margaret-doc-001",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "date": "2023-03-10T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Nursing Note"
+        },
+        "author": [
+          {
+            "display": "RN Thompson"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "MDMvMTAvMjAyMyAtIE51cnNpbmcgTm90ZQpBdXRob3I6IFJOIFRob21wc29uCgpCaWxhdGVyYWwgYW5rbGUgZWRlbWEgbm90ZWQgb24gcGh5c2ljYWwgYXNzZXNzbWVudCB0b2RheS4gUGF0aWVudCByZXBvcnRzIHRoZSBzd2VsbGluZyBzdGFydGVkIGFwcHJveGltYXRlbHkgMyB3ZWVrcyBhZ28gYW5kIGhhcyBiZWVuIGdyYWR1YWxseSB3b3JzZW5pbmcuIFBpdHRpbmcgZWRlbWEgMisgYmlsYXRlcmFsIGxvd2VyIGV4dHJlbWl0aWVzLiBObyBwYWluIG9yIHRlbmRlcm5lc3Mgb24gcGFscGF0aW9uLiBQYXRpZW50IGRlbmllcyBzaG9ydG5lc3Mgb2YgYnJlYXRoIG9yIGNoZXN0IHBhaW4uCgpSZWxldmFudCBtZWRpY2F0aW9uIGhpc3Rvcnk6IFBhdGllbnQgaGFzIGJlZW4gdGFraW5nIGFtbG9kaXBpbmUgNW1nIGRhaWx5IGZvciBibG9vZCBwcmVzc3VyZSBzaW5jZSBKYW51YXJ5IDIwLCAyMDIzIChhcHByb3hpbWF0ZWx5IDcgd2Vla3MgYWdvKS4gTm8gb3RoZXIgbmV3IG1lZGljYXRpb25zIHNpbmNlIHRoYXQgdGltZS4KClBhdGllbnQgaXMgb3RoZXJ3aXNlIGNvbWZvcnRhYmxlLiBCbG9vZCBwcmVzc3VyZSB0b2RheTogMTI4Lzc2LiBIZWFydCByYXRlIDcyLgoKTm90ZTogUGVyaXBoZXJhbCBlZGVtYSBpcyBhIGtub3duIHNpZGUgZWZmZWN0IG9mIGNhbGNpdW0gY2hhbm5lbCBibG9ja2VycyBpbmNsdWRpbmcgYW1sb2RpcGluZSwgb2NjdXJyaW5nIGluIGFwcHJveGltYXRlbHkgMTAtMTUlIG9mIHBhdGllbnRzLiBXaWxsIGZsYWcgdGhpcyBmaW5kaW5nIGZvciBwcm92aWRlciByZXZpZXcgYXQgbmV4dCBhcHBvaW50bWVudCB0byBkZXRlcm1pbmUgd2hldGhlciBlZGVtYSBpcyBtZWRpY2F0aW9uLXJlbGF0ZWQgdnMuIG90aGVyIGNhdXNlLgo="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/margaret-doc-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "margaret-doc-002",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "date": "2023-06-02T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Nursing Note"
+        },
+        "author": [
+          {
+            "display": "RN Martinez"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "MDYvMDIvMjAyMyAtIE51cnNpbmcgTm90ZQpBdXRob3I6IFJOIE1hcnRpbmV6CgpQYXRpZW50IHByZXNlbnRzIHRvZGF5IHJlcG9ydGluZyB1cmluYXJ5IHVyZ2VuY3kgYW5kIGZyZXF1ZW5jeSB0aGF0IGhhcyBiZWVuIHdvcnNlbmluZyBvdmVyIHRoZSBwYXN0IDMgd2Vla3MuIFNoZSBkZXNjcmliZXMgYSBzdHJvbmcgc3VkZGVuIHVyZ2UgdG8gdXJpbmF0ZSB3aXRoIHNldmVyYWwgbmVhci1hY2NpZGVudHMgYW5kIDIgY29uZmlybWVkIGVwaXNvZGVzIG9mIHVyZ2UgaW5jb250aW5lbmNlIHRoaXMgd2Vlay4gU2hlIGlzIHZlcnkgZGlzdHJlc3NlZCBhbmQgc3RhdGVzIHRoaXMgaXMgc2lnbmlmaWNhbnRseSBhZmZlY3RpbmcgaGVyIHF1YWxpdHkgb2YgbGlmZSBhbmQgYWJpbGl0eSB0byBsZWF2ZSB0aGUgaG91c2UuCgpQYXRpZW50IGRlbmllcyBidXJuaW5nIG9yIHBhaW4gd2l0aCB1cmluYXRpb24sIGZldmVyLCBjaGlsbHMsIG9yIGZsYW5rIHBhaW4uIE5vIHNpZ25zIHN1Z2dlc3RpdmUgb2YgdXJpbmFyeSB0cmFjdCBpbmZlY3Rpb24uIFVyaW5lIGRpcHN0aWNrIG5lZ2F0aXZlIGZvciBuaXRyaXRlcyBhbmQgbGV1a29jeXRlcy4KCk1lZGljYXRpb24gaGlzdG9yeTogUGF0aWVudCBzdGFydGVkIGZ1cm9zZW1pZGUgMjBtZyBkYWlseSBvbiBNYXJjaCAxOCwgMjAyMyAoYXBwcm94aW1hdGVseSAxMSB3ZWVrcyBhZ28pIGZvciBhbmtsZSBzd2VsbGluZy4gU2hlIHJlbWFpbnMgb24gYW1sb2RpcGluZSA1bWcgZGFpbHkuCgpQYXRpZW50IGlzIHJlcXVlc3Rpbmcgc29tZXRoaW5nIHRvIGhlbHAgd2l0aCB0aGUgYmxhZGRlciB1cmdlbmN5LiBXaWxsIHJlZmVyIHRvIHByb3ZpZGVyIGZvciBhc3Nlc3NtZW50IGFuZCBtYW5hZ2VtZW50IG9mIHVyZ2UgdXJpbmFyeSBpbmNvbnRpbmVuY2UuCgpWaXRhbCBzaWduczogQlAgMTMwLzc4LCBIUiA3NCwgYWZlYnJpbGUuCg=="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/margaret-doc-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "margaret-doc-003",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "date": "2023-10-05T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Nursing Note"
+        },
+        "author": [
+          {
+            "display": "RN Thompson"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "MTAvMDUvMjAyMyAtIE51cnNpbmcgTm90ZQpBdXRob3I6IFJOIFRob21wc29uCgpQYXRpZW50IGFjY29tcGFuaWVkIGJ5IGhlciBkYXVnaHRlciB0b2RheS4gRGF1Z2h0ZXIgaXMgdmVyeSBjb25jZXJuZWQgYW5kIHJlcG9ydHMgdGhhdCBoZXIgbW90aGVyIGhhcyBiZWVuIGluY3JlYXNpbmdseSBjb25mdXNlZCBhbmQgZm9yZ2V0ZnVsIG92ZXIgdGhlIHBhc3QgMiBtb250aHMuIFNoZSBkZXNjcmliZXMgdGhlIGZvbGxvd2luZzoKCi0gRm9yZ290IGhlciBkYXVnaHRlcidzIG5hbWUgb24gdHdvIHNlcGFyYXRlIG9jY2FzaW9ucyBsYXN0IHdlZWsKLSBHZXRzIGNvbmZ1c2VkIGFib3V0IHRoZSBkYXkgYW5kIHRpbWUgcmVndWxhcmx5Ci0gRGlmZmljdWx0eSBmaW5kaW5nIHdvcmRzIG1pZC1zZW50ZW5jZSAoInRpcCBvZiB0aGUgdG9uZ3VlIiBjb25zdGFudGx5KQotIExlZnQgdGhlIHN0b3ZlIG9uIHR3aWNlIHJlY2VudGx5Ci0gU2VlbXMgbW9yZSBmYXRpZ3VlZCBhbmQgbGVzcyBlbmdhZ2VkIHRoYW4gdXN1YWwKClBhdGllbnQgbWluaW1pemVzIHRoZXNlIGNvbmNlcm5zIGFuZCBkZW5pZXMgYW55IG1lbW9yeSBwcm9ibGVtcy4gU2hlIGF0dHJpYnV0ZXMgaXQgdG8gImp1c3QgZ2V0dGluZyBvbGRlci4iCgpNZWRpY2F0aW9uIGhpc3RvcnkgcmV2aWV3ZWQ6IFBhdGllbnQgaXMgY3VycmVudGx5IHRha2luZyBveHlidXR5bmluIDVtZyB0d2ljZSBkYWlseSBmb3IgdXJpbmFyeSBpbmNvbnRpbmVuY2UsIHdoaWNoIHdhcyBzdGFydGVkIG9uIEp1bmUgMTQsIDIwMjMgKGFwcHJveGltYXRlbHkgMy41IG1vbnRocyBhZ28pLiBBbHNvIG9uIGZ1cm9zZW1pZGUgYW5kIGFtbG9kaXBpbmUuCgpOdXJzZSdzIG9ic2VydmF0aW9uOiBPeHlidXR5bmluIGlzIGEgc3Ryb25nIGFudGljaG9saW5lcmdpYyBtZWRpY2F0aW9uLiBBbnRpY2hvbGluZXJnaWMgbWVkaWNhdGlvbnMgYXJlIGFzc29jaWF0ZWQgd2l0aCBjb2duaXRpdmUgaW1wYWlybWVudCwgY29uZnVzaW9uLCBhbmQgbWVtb3J5IHByb2JsZW1zIHBhcnRpY3VsYXJseSBpbiBlbGRlcmx5IHBhdGllbnRzLiBUaGUgb25zZXQgb2YgdGhlc2UgY29nbml0aXZlIHN5bXB0b21zIDItMyBtb250aHMgYWZ0ZXIgc3RhcnRpbmcgb3h5YnV0eW5pbiB3YXJyYW50cyBmb3JtYWwgZXZhbHVhdGlvbiBhbmQgY29uc2lkZXJhdGlvbiBvZiBtZWRpY2F0aW9uIHJldmlldy4KCldpbGwgZmxhZyBmb3IgcHJvdmlkZXIgYXNzZXNzbWVudC4gTU1TRSB0byBiZSBwZXJmb3JtZWQgYXQgbmV4dCB2aXNpdC4K"
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/margaret-doc-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "margaret-doc-004",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/margaret-001"
+        },
+        "date": "2023-10-12T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Patel MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "MTAvMTIvMjAyMyAtIFBoeXNpY2lhbiBOb3RlCkF1dGhvcjogRHIuIFBhdGVsLCBNRAoKQ0hJRUYgQ09NUExBSU5UOiBDb2duaXRpdmUgZGVjbGluZSBwZXIgZmFtaWx5IHJlcG9ydC4KCkhJU1RPUlkgT0YgUFJFU0VOVCBJTExORVNTOgpNYXJnYXJldCBUaG9tcHNvbiBpcyBhIDc2LXllYXItb2xkIGZlbWFsZSBwcmVzZW50aW5nIHdpdGggYSAyLTMgbW9udGggaGlzdG9yeSBvZiBwcm9ncmVzc2l2ZSBjb2duaXRpdmUgZGVjbGluZSBwZXIgZmFtaWx5IHJlcG9ydC4gRGF1Z2h0ZXIgZGVzY3JpYmVzIGluY3JlYXNpbmcgZm9yZ2V0ZnVsbmVzcywgY29uZnVzaW9uLCB3b3JkLWZpbmRpbmcgZGlmZmljdWx0eSwgYW5kIHR3byBvY2Nhc2lvbnMgb2YgZm9yZ2V0dGluZyB0aGUgZGF1Z2h0ZXIncyBuYW1lLiBQYXRpZW50IGRlbmllcyBzaWduaWZpY2FudCBzeW1wdG9tcyBidXQgZmFtaWx5IGlzIGNsZWFybHkgY29uY2VybmVkLgoKQ09HTklUSVZFIEFTU0VTU01FTlQ6Ck1NU0Ugc2NvcmUgdG9kYXk6IDIyLzMwIChtaWxkIGNvZ25pdGl2ZSBpbXBhaXJtZW50IHJhbmdlOyBub3JtYWwgPj0gMjcvMzApCkRlZmljaXRzIG5vdGVkIGluOiBkZWxheWVkIHJlY2FsbCAoMi81KSwgb3JpZW50YXRpb24gdG8gZGF0ZSAobG9zdCAyIHBvaW50cyksIHNlcmlhbCA3cyAobG9zdCAyIHBvaW50cykKCkNVUlJFTlQgTUVESUNBVElPTlM6Ci0gQW1sb2RpcGluZSA1bWcgZGFpbHkgKGh5cGVydGVuc2lvbiwgc2luY2UgSmFuIDIwMjMpCi0gRnVyb3NlbWlkZSAyMG1nIGRhaWx5IChwZXJpcGhlcmFsIGVkZW1hLCBzaW5jZSBNYXIgMjAyMykKLSBPeHlidXR5bmluIDVtZyBCSUQgKHVyZ2UgdXJpbmFyeSBpbmNvbnRpbmVuY2UsIHNpbmNlIEp1biAyMDIzKQoKUkVMRVZBTlQgTUVESUNBVElPTiBDT05TSURFUkFUSU9OOgpPeHlidXR5bmluIGlzIGEgcG90ZW50IGFudGljaG9saW5lcmdpYyBhZ2VudCB3aXRoIGFuIEFudGljaG9saW5lcmdpYyBDb2duaXRpdmUgQnVyZGVuIChBQ0IpIHNjb3JlIG9mIDMg4oCUIHRoZSBoaWdoZXN0IHJpc2sgY2F0ZWdvcnkuIEFudGljaG9saW5lcmdpYyBtZWRpY2F0aW9ucyBhcmUgYSB3ZWxsLWRvY3VtZW50ZWQgY2F1c2Ugb2YgZHJ1Zy1pbmR1Y2VkIGNvZ25pdGl2ZSBpbXBhaXJtZW50LCBwYXJ0aWN1bGFybHkgaW4gcGF0aWVudHMgb3ZlciA2NS4gVGhlIHRlbXBvcmFsIGNvcnJlbGF0aW9uIGJldHdlZW4gb3h5YnV0eW5pbiBpbml0aWF0aW9uIChKdW5lIDIwMjMpIGFuZCBvbnNldCBvZiBjb2duaXRpdmUgc3ltcHRvbXMgKGFwcHJveGltYXRlbHkgQXVndXN0IDIwMjMpIGlzIG5vdGV3b3J0aHkuCgpESUZGRVJFTlRJQUwgRElBR05PU0lTOgoxLiBFYXJseSBBbHpoZWltZXIncyBkaXNlYXNlCjIuIERydWctaW5kdWNlZCBjb2duaXRpdmUgaW1wYWlybWVudCBzZWNvbmRhcnkgdG8gYW50aWNob2xpbmVyZ2ljIG1lZGljYXRpb24gKG94eWJ1dHluaW4pCjMuIE90aGVyIGRlbWVudGlhICh2YXNjdWxhciwgTGV3eSBib2R5LCBmcm9udG90ZW1wb3JhbCDigJQgbGVzcyBsaWtlbHkgYXQgdGhpcyBzdGFnZSkKClBMQU46CjEuIE5ldXJvbG9neSByZWZlcnJhbCBmb3IgZm9ybWFsIGRlbWVudGlhIHdvcmt1cCBhbmQgbmV1cm9wc3ljaG9sb2dpY2FsIHRlc3RpbmcKMi4gQW50aWNob2xpbmVyZ2ljIG1lZGljYXRpb24gcmV2aWV3IOKAlCBxdWVzdGlvbiB3aGV0aGVyIG94eWJ1dHluaW4gZGlzY29udGludWF0aW9uIHRyaWFsIGlzIGFwcHJvcHJpYXRlIGJlZm9yZSBjb21taXR0aW5nIHRvIEFsemhlaW1lcidzIGRpYWdub3NpcwozLiBNUkkgYnJhaW4gb3JkZXJlZAo0LiBUU0gsIEIxMiwgZm9sYXRlLCBDQkMsIEJNUCBvcmRlcmVkIHRvIHJ1bGUgb3V0IHJldmVyc2libGUgY2F1c2VzCgpOT1RFOiBBIHRyaWFsIG9mIG94eWJ1dHluaW4gZGlzY29udGludWF0aW9uLCBpZiBjbGluaWNhbGx5IGFwcHJvcHJpYXRlIGZvciBoZXIgdXJpbmFyeSBzeW1wdG9tcywgY291bGQgaGVscCBjbGFyaWZ5IHdoZXRoZXIgY29nbml0aXZlIGltcGFpcm1lbnQgaXMgZHJ1Zy1pbmR1Y2VkIHZzLiBuZXVyb2RlZ2VuZXJhdGl2ZS4gVGhpcyBzaG91bGQgYmUgZGlzY3Vzc2VkIHdpdGggcGF0aWVudCBhbmQgZmFtaWx5Lgo="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/margaret-doc-004"
+      }
+    }
+  ]
+}

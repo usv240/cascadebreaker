@@ -1,0 +1,21 @@
+CLINICAL NOTE — Primary Care
+Date: December 5, 2023
+Author: Dr. Sarah Kim, MD
+Patient: Robert Chen, 65M
+
+CHIEF COMPLAINT: Medication review and cough follow-up.
+
+HISTORY: Mr. Chen returns for medication review. He has now been on ibuprofen 600mg TID for 11 months, pantoprazole 40mg for 11 months, lisinopril 10mg for 7 months, and dextromethorphan/guaifenesin PRN for cough x 2.5 months. He reports the cough has not resolved — still present daily, especially at night. He has been using the cough medication almost every day.
+
+BP today: 144/88 — still above target despite lisinopril. Considering dose increase or adding second agent.
+
+ASSESSMENT:
+1. Persistent cough — inadequate response to dextromethorphan. ACE inhibitor cough now more likely given failure of cough suppressant to resolve symptoms. Need to discuss lisinopril switch to ARB.
+2. Blood pressure not at goal on lisinopril 10mg. Note: continued use of high-dose ibuprofen (NSAIDs) is known to reduce the efficacy of ACE inhibitors and other antihypertensives via prostaglandin-mediated mechanisms. The ibuprofen may be blunting the antihypertensive effect of lisinopril.
+3. Patient on 4 medications. Three of them (lisinopril, pantoprazole, dextromethorphan) are treating conditions that may be directly related to the ibuprofen.
+
+PLAN:
+- Switching lisinopril to losartan 50mg to address likely ACE inhibitor cough.
+- Discuss reducing ibuprofen dose or switching to topical diclofenac gel to reduce systemic cardiovascular and BP effects.
+- Continue pantoprazole for now.
+- Recheck BP in 6 weeks after switch to losartan.

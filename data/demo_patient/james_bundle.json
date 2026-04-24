@@ -1,0 +1,614 @@
+{
+  "resourceType": "Bundle",
+  "type": "batch",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "james-wright",
+        "name": [
+          {
+            "family": "Wright",
+            "given": [
+              "James"
+            ],
+            "text": "James Wright",
+            "use": "official"
+          }
+        ],
+        "birthDate": "1970-03-14",
+        "gender": "male"
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Patient/james-wright"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-med-001",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1191",
+              "display": "aspirin"
+            }
+          ],
+          "text": "Aspirin 81mg oral tablet"
+        },
+        "authoredOn": "2021-08-10",
+        "reasonCode": [
+          {
+            "text": "Cardiovascular risk reduction \u00e2\u20ac\u201d history of atrial fibrillation"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "81mg once daily with food"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/james-med-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-med-002",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "316672",
+              "display": "cholecalciferol"
+            }
+          ],
+          "text": "Cholecalciferol (Vitamin D3) 2000 IU oral capsule"
+        },
+        "authoredOn": "2022-01-15",
+        "reasonCode": [
+          {
+            "text": "Vitamin D deficiency \u00e2\u20ac\u201d lab confirmed 25-OH-D level 18 ng/mL"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "2000 IU once daily"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/james-med-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "james-med-003",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "6918",
+              "display": "metoprolol"
+            }
+          ],
+          "text": "Metoprolol succinate 50mg oral tablet"
+        },
+        "authoredOn": "2021-08-10",
+        "reasonCode": [
+          {
+            "text": "Atrial fibrillation \u00e2\u20ac\u201d rate control"
+          }
+        ],
+        "dosageInstruction": [
+          {
+            "text": "50mg once daily in the morning"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/james-med-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "james-cond-001",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I48.0",
+              "display": "Paroxysmal atrial fibrillation"
+            }
+          ],
+          "text": "Paroxysmal atrial fibrillation"
+        },
+        "onsetDateTime": "2021-07-22",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/james-cond-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "james-cond-002",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E55.9",
+              "display": "Vitamin D deficiency, unspecified"
+            }
+          ],
+          "text": "Vitamin D deficiency"
+        },
+        "onsetDateTime": "2022-01-10",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active",
+              "display": "Active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item",
+                "display": "Problem List Item"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Condition/james-cond-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-enc-001",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Office visit \u00e2\u20ac\u201d cardiology"
+          }
+        ],
+        "period": {
+          "start": "2021-08-10"
+        },
+        "reasonCode": [
+          {
+            "text": "Atrial fibrillation \u00e2\u20ac\u201d initial management"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/james-enc-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-enc-002",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Office visit \u00e2\u20ac\u201d primary care"
+          }
+        ],
+        "period": {
+          "start": "2022-01-15"
+        },
+        "reasonCode": [
+          {
+            "text": "Annual physical \u00e2\u20ac\u201d vitamin D deficiency found on routine labs"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/james-enc-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "james-enc-003",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Office visit \u00e2\u20ac\u201d cardiology follow-up"
+          }
+        ],
+        "period": {
+          "start": "2024-02-20"
+        },
+        "reasonCode": [
+          {
+            "text": "AF rate control review \u00e2\u20ac\u201d well-controlled on metoprolol"
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/james-enc-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-lab-001",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "14635-7",
+              "display": "25-hydroxyvitamin D3 [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Vitamin D (25-OH)"
+        },
+        "effectiveDateTime": "2022-01-10",
+        "valueQuantity": {
+          "value": 18,
+          "unit": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/james-lab-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-lab-002",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "14635-7",
+              "display": "25-hydroxyvitamin D3 [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Vitamin D (25-OH)"
+        },
+        "effectiveDateTime": "2022-07-15",
+        "valueQuantity": {
+          "value": 42,
+          "unit": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/james-lab-002"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-lab-003",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Creatinine"
+        },
+        "effectiveDateTime": "2024-02-20",
+        "valueQuantity": {
+          "value": 0.95,
+          "unit": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/james-lab-003"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "james-lab-004",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "55284-4",
+              "display": "Blood pressure systolic and diastolic"
+            }
+          ],
+          "text": "Blood Pressure"
+        },
+        "effectiveDateTime": "2024-02-20",
+        "valueQuantity": {
+          "value": 122,
+          "unit": "mmHg"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N",
+                "display": "Normal"
+              }
+            ]
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/james-lab-004"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "james-doc-001",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "date": "2021-08-10T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Lisa Nguyen MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "Q0xJTklDQUwgTk9URSDigJQgQ2FyZGlvbG9neQpEYXRlOiBBdWd1c3QgMTAsIDIwMjEKQXV0aG9yOiBEci4gTGlzYSBOZ3V5ZW4sIE1EIChDYXJkaW9sb2d5KQpQYXRpZW50OiBKYW1lcyBXcmlnaHQsIDUxTQoKQ0hJRUYgQ09NUExBSU5UOiBQYWxwaXRhdGlvbnMsIG9jY2FzaW9uYWwgc2hvcnRuZXNzIG9mIGJyZWF0aCBvbiBleGVydGlvbiB4IDMgd2Vla3MuCgpISVNUT1JZIE9GIFBSRVNFTlQgSUxMTkVTUzoKTXIuIFdyaWdodCBpcyBhIDUxLXllYXItb2xkIG1hbGUgd2l0aCBubyBzaWduaWZpY2FudCBwcmlvciBjYXJkaWFjIGhpc3Rvcnkgd2hvIHByZXNlbnRzIGZvbGxvd2luZyBhbiBlcGlzb2RlIG9mIHN1c3RhaW5lZCBwYWxwaXRhdGlvbnMgbGFzdGluZyBhcHByb3hpbWF0ZWx5IDQgaG91cnMuIEhlIHdhcyBzZWVuIGluIHRoZSBlbWVyZ2VuY3kgZGVwYXJ0bWVudCBsYXN0IG1vbnRoIHdoZXJlIHBhcm94eXNtYWwgYXRyaWFsIGZpYnJpbGxhdGlvbiB3YXMgZG9jdW1lbnRlZCBvbiAxMi1sZWFkIEVDRy4gSGUgcmVwb3J0cyAzIHNpbWlsYXIgZXBpc29kZXMgb3ZlciB0aGUgcGFzdCAyIG1vbnRocywgZWFjaCBzZWxmLXRlcm1pbmF0aW5nIHdpdGhpbiBob3Vycy4gTm8gY2hlc3QgcGFpbi4gTm8gc3luY29wZS4KClBBU1QgTUVESUNBTCBISVNUT1JZOiBOb25lIHNpZ25pZmljYW50LiBObyBwcmlvciBtZWRpY2F0aW9ucy4KClBIWVNJQ0FMIEVYQU1JTkFUSU9OOgpCUCAxMjgvNzggbW1IZy4gSFIgNzQgYnBtLCByZWd1bGFyIGF0IHRpbWUgb2YgZXhhbS4gTm8gcGVyaXBoZXJhbCBlZGVtYS4gTHVuZ3MgY2xlYXIuIE5vIG11cm11cnMuCgpBU1NFU1NNRU5UIEFORCBQTEFOOgoxLiBQYXJveHlzbWFsIGF0cmlhbCBmaWJyaWxsYXRpb24g4oCUIENIQURTMi1WQVNjIHNjb3JlIDEgKGFnZSA8NjUsIG5vIG90aGVyIHJpc2sgZmFjdG9ycykuIFN0YXJ0ZWQgb24gYXNwaXJpbiA4MW1nIGRhaWx5IGZvciBjYXJkaW92YXNjdWxhciByaXNrIHJlZHVjdGlvbi4gUmF0ZSBjb250cm9sIGluaXRpYXRlZCB3aXRoIG1ldG9wcm9sb2wgc3VjY2luYXRlIDUwbWcgZGFpbHkuCjIuIE5vIHNpZ25zIG9mIGhlYXJ0IGZhaWx1cmUsIG5vIGVkZW1hLCBubyBkeXNwbmVhIGF0IHJlc3QuCjMuIEhvbHRlciBtb25pdG9yIG9yZGVyZWQgZm9yIG5leHQgMiB3ZWVrcy4KNC4gRm9sbG93LXVwIGluIDMgbW9udGhzLgoKVGhlIG1lZGljYXRpb25zIHByZXNjcmliZWQgdG9kYXkgYXJlIHNwZWNpZmljYWxseSBpbmRpY2F0ZWQgZm9yIHRoZSBkb2N1bWVudGVkIGF0cmlhbCBmaWJyaWxsYXRpb24uIE1ldG9wcm9sb2wgaXMgYmVpbmcgdXNlZCBmb3IgcmF0ZSBjb250cm9sOyBhc3BpcmluIGZvciB0aHJvbWJvZW1ib2xpYyByaXNrIHJlZHVjdGlvbiBhdCB0aGlzIENIQURTMi1WQVNjIHNjb3JlLgoKRHIuIExpc2EgTmd1eWVuLCBNRAo="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/james-doc-001"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "james-doc-002",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/james-wright"
+        },
+        "date": "2022-01-15T00:00:00Z",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34109-9",
+              "display": "Note"
+            }
+          ],
+          "text": "Physician Note"
+        },
+        "author": [
+          {
+            "display": "Dr. Mark Chen MD"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "data": "Q0xJTklDQUwgTk9URSDigJQgUHJpbWFyeSBDYXJlCkRhdGU6IEphbnVhcnkgMTUsIDIwMjIKQXV0aG9yOiBEci4gTWFyayBDaGVuLCBNRApQYXRpZW50OiBKYW1lcyBXcmlnaHQsIDUxTQoKVklTSVQgUFVSUE9TRTogQW5udWFsIHBoeXNpY2FsIGV4YW1pbmF0aW9uLgoKSElTVE9SWToKTXIuIFdyaWdodCBpcyBkb2luZyB3ZWxsIG92ZXJhbGwuIEFGIGVwaXNvZGVzIGhhdmUgYmVjb21lIGxlc3MgZnJlcXVlbnQgb24gbWV0b3Byb2xvbCDigJQgb25lIG1pbGQgZXBpc29kZSBpbiB0aGUgcGFzdCA2IG1vbnRocy4gSGUgcmVwb3J0cyBubyBuZXcgc3ltcHRvbXMuIEhlIGhhcyBiZWVuIGNvbXBsaWFudCB3aXRoIGFzcGlyaW4gYW5kIG1ldG9wcm9sb2wuCgpMQUJPUkFUT1JZIFJFVklFVzoKUm91dGluZSBsYWJzIGRyYXduIHRoaXMgd2Vlay4gTm90YWJsZSBmaW5kaW5nOiAyNS1oeWRyb3h5dml0YW1pbiBEIGxldmVsIDE4IG5nL21MIOKAlCBiZWxvdyB0aGUgbm9ybWFsIHJhbmdlICgzMC0xMDAgbmcvbUwpLiBUaGlzIGlzIGNvbnNpc3RlbnQgd2l0aCBkaWV0YXJ5IGluc3VmZmljaWVuY3kuIE5vIHN5bXB0b21zIG9mIHZpdGFtaW4gRCBkZWZpY2llbmN5IChubyBib25lIHBhaW4sIG5vIGZhdGlndWUgYmV5b25kIGJhc2VsaW5lKS4KCk1FRElDQVRJT05TIFJFVklFV0VEOgotIEFzcGlyaW4gODFtZyDigJQgY29udGludWVkLCBhcHByb3ByaWF0ZSBmb3IgQUYgY2FyZGlvdmFzY3VsYXIgcmlzayByZWR1Y3Rpb24KLSBNZXRvcHJvbG9sIDUwbWcg4oCUIGNvbnRpbnVlZCwgcmF0ZSBjb250cm9sIGFkZXF1YXRlIChyZXN0aW5nIEhSIDY4LTc0IGF0IGhvbWUgcGVyIHBhdGllbnQgbG9nKQoKTm8gbmV3IHN5bXB0b21zIHNpbmNlIGxhc3QgdmlzaXQgdGhhdCB3b3VsZCBzdWdnZXN0IGFueSBkcnVnIHNpZGUgZWZmZWN0cy4gTm8gZWRlbWEsIG5vIHVyaW5hcnkgY2hhbmdlcywgbm8gR0kgY29tcGxhaW50cywgbm8gY29nbml0aXZlIGNvbXBsYWludHMuCgpQTEFOOgoxLiBWaXRhbWluIEQgZGVmaWNpZW5jeSDigJQgc3RhcnQgY2hvbGVjYWxjaWZlcm9sIDIwMDAgSVUgZGFpbHkuIFRoaXMgaXMgYW4gaW5kZXBlbmRlbnQgbnV0cml0aW9uYWwgZGVmaWNpZW5jeSwgY29uZmlybWVkIGJ5IGxhYi4gTm90IHJlbGF0ZWQgdG8gYW55IGN1cnJlbnQgbWVkaWNhdGlvbi4KMi4gUmVjaGVjayB2aXRhbWluIEQgbGV2ZWwgaW4gNiBtb250aHMuCjMuIENvbnRpbnVlIGN1cnJlbnQgQUYgbWVkaWNhdGlvbnMgdW5jaGFuZ2VkLgoKRHIuIE1hcmsgQ2hlbiwgTUQK"
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/james-doc-002"
+      }
+    }
+  ]
+}

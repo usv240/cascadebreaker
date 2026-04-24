@@ -1,0 +1,9 @@
+[
+  {
+    "resourceType": "Patient",
+    "id": "james-wright",
+    "name": [{"family": "Wright", "given": ["James"], "text": "James Wright", "use": "official"}],
+    "birthDate": "1970-03-14",
+    "gender": "male"
+  }
+]

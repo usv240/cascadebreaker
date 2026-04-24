@@ -1,0 +1,18 @@
+CLINICAL NOTE — Primary Care
+Date: January 15, 2023
+Author: Dr. Sarah Kim, MD
+Patient: Robert Chen, 65M
+
+CHIEF COMPLAINT: Worsening lower back pain and bilateral knee pain x 3 months.
+
+HISTORY: Mr. Chen is a 65-year-old male with a history of osteoarthritis presenting with progressive lumbar spine pain and bilateral knee pain. Pain rated 6/10 at rest, 8/10 with activity. Over-the-counter acetaminophen no longer providing relief. No prior NSAID use.
+
+ASSESSMENT: Osteoarthritis with inadequate pain control on acetaminophen.
+
+PLAN:
+- Starting ibuprofen 600mg TID with food for improved anti-inflammatory effect.
+- Adding pantoprazole 40mg daily for GI protection given anticipated long-term NSAID use.
+- Patient counseled on NSAID risks including GI and cardiovascular effects.
+- Follow up in 3 months or sooner if symptoms worsen.
+- Baseline BP today: 128/82. Within normal limits.
+- No current antihypertensive medications.

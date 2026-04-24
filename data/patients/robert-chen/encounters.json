@@ -1,0 +1,29 @@
+[
+  {
+    "resourceType": "Encounter",
+    "id": "robert-enc-001",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "finished",
+    "type": [{"text": "Office visit - primary care"}],
+    "period": {"start": "2023-01-15", "end": "2023-01-15"},
+    "reasonCode": [{"text": "Back pain and knee pain follow-up"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "robert-enc-002",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "finished",
+    "type": [{"text": "Office visit - primary care"}],
+    "period": {"start": "2023-05-08", "end": "2023-05-08"},
+    "reasonCode": [{"text": "Routine follow-up - elevated blood pressure noted"}]
+  },
+  {
+    "resourceType": "Encounter",
+    "id": "robert-enc-003",
+    "subject": {"reference": "Patient/robert-chen"},
+    "status": "finished",
+    "type": [{"text": "Office visit - primary care"}],
+    "period": {"start": "2023-09-20", "end": "2023-09-20"},
+    "reasonCode": [{"text": "Persistent cough x 6 weeks"}]
+  }
+]

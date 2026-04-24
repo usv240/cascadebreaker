@@ -1,0 +1,24 @@
+CLINICAL NOTE — Cardiology
+Date: August 10, 2021
+Author: Dr. Lisa Nguyen, MD (Cardiology)
+Patient: James Wright, 51M
+
+CHIEF COMPLAINT: Palpitations, occasional shortness of breath on exertion x 3 weeks.
+
+HISTORY OF PRESENT ILLNESS:
+Mr. Wright is a 51-year-old male with no significant prior cardiac history who presents following an episode of sustained palpitations lasting approximately 4 hours. He was seen in the emergency department last month where paroxysmal atrial fibrillation was documented on 12-lead ECG. He reports 3 similar episodes over the past 2 months, each self-terminating within hours. No chest pain. No syncope.
+
+PAST MEDICAL HISTORY: None significant. No prior medications.
+
+PHYSICAL EXAMINATION:
+BP 128/78 mmHg. HR 74 bpm, regular at time of exam. No peripheral edema. Lungs clear. No murmurs.
+
+ASSESSMENT AND PLAN:
+1. Paroxysmal atrial fibrillation — CHADS2-VASc score 1 (age <65, no other risk factors). Started on aspirin 81mg daily for cardiovascular risk reduction. Rate control initiated with metoprolol succinate 50mg daily.
+2. No signs of heart failure, no edema, no dyspnea at rest.
+3. Holter monitor ordered for next 2 weeks.
+4. Follow-up in 3 months.
+
+The medications prescribed today are specifically indicated for the documented atrial fibrillation. Metoprolol is being used for rate control; aspirin for thromboembolic risk reduction at this CHADS2-VASc score.
+
+Dr. Lisa Nguyen, MD

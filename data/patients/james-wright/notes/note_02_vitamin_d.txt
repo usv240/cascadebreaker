@@ -1,0 +1,25 @@
+CLINICAL NOTE — Primary Care
+Date: January 15, 2022
+Author: Dr. Mark Chen, MD
+Patient: James Wright, 51M
+
+VISIT PURPOSE: Annual physical examination.
+
+HISTORY:
+Mr. Wright is doing well overall. AF episodes have become less frequent on metoprolol — one mild episode in the past 6 months. He reports no new symptoms. He has been compliant with aspirin and metoprolol.
+
+LABORATORY REVIEW:
+Routine labs drawn this week. Notable finding: 25-hydroxyvitamin D level 18 ng/mL — below the normal range (30-100 ng/mL). This is consistent with dietary insufficiency. No symptoms of vitamin D deficiency (no bone pain, no fatigue beyond baseline).
+
+MEDICATIONS REVIEWED:
+- Aspirin 81mg — continued, appropriate for AF cardiovascular risk reduction
+- Metoprolol 50mg — continued, rate control adequate (resting HR 68-74 at home per patient log)
+
+No new symptoms since last visit that would suggest any drug side effects. No edema, no urinary changes, no GI complaints, no cognitive complaints.
+
+PLAN:
+1. Vitamin D deficiency — start cholecalciferol 2000 IU daily. This is an independent nutritional deficiency, confirmed by lab. Not related to any current medication.
+2. Recheck vitamin D level in 6 months.
+3. Continue current AF medications unchanged.
+
+Dr. Mark Chen, MD

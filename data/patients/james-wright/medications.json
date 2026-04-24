@@ -1,0 +1,44 @@
+[
+  {
+    "resourceType": "MedicationRequest",
+    "id": "james-med-001",
+    "subject": {"reference": "Patient/james-wright"},
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "1191", "display": "aspirin"}],
+      "text": "Aspirin 81mg oral tablet"
+    },
+    "authoredOn": "2021-08-10",
+    "reasonCode": [{"text": "Cardiovascular risk reduction — history of atrial fibrillation"}],
+    "dosageInstruction": [{"text": "81mg once daily with food"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "james-med-002",
+    "subject": {"reference": "Patient/james-wright"},
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "316672", "display": "cholecalciferol"}],
+      "text": "Cholecalciferol (Vitamin D3) 2000 IU oral capsule"
+    },
+    "authoredOn": "2022-01-15",
+    "reasonCode": [{"text": "Vitamin D deficiency — lab confirmed 25-OH-D level 18 ng/mL"}],
+    "dosageInstruction": [{"text": "2000 IU once daily"}]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "id": "james-med-003",
+    "subject": {"reference": "Patient/james-wright"},
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [{"system": "http://www.nlm.nih.gov/research/umls/rxnorm", "code": "6918", "display": "metoprolol"}],
+      "text": "Metoprolol succinate 50mg oral tablet"
+    },
+    "authoredOn": "2021-08-10",
+    "reasonCode": [{"text": "Atrial fibrillation — rate control"}],
+    "dosageInstruction": [{"text": "50mg once daily in the morning"}]
+  }
+]
