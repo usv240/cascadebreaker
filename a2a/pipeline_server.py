@@ -48,7 +48,7 @@ def _load_prompt(name: str) -> str:
 def _call_claude(system: str, user_message: str, max_tokens: int = 2048) -> str:
     client = anthropic.Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
     response = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001"),
         max_tokens=max_tokens,
         system=system,
         messages=[{"role": "user", "content": user_message}],

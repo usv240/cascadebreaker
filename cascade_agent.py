@@ -161,7 +161,7 @@ def run_detective(
 
     while True:
         response = client.messages.create(
-            model="claude-haiku-4-5-20251001",
+            model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001"),
             max_tokens=4096,
             system=system,
             tools=TOOL_SCHEMAS,
@@ -389,7 +389,7 @@ def _generate_patient_story(patient_id: str, sbar: str, client) -> str:
     system = _load_prompt("narrator_system")
     try:
         response = client.messages.create(
-            model="claude-haiku-4-5-20251001",
+            model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001"),
             max_tokens=512,
             system=system,
             messages=[
@@ -496,7 +496,7 @@ def run_validator(
     sbar_excerpt = sbar[:1500] if sbar else "[No SBAR provided — validate from structured data only]"
 
     response = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001"),
         max_tokens=2048,
         system=system,
         messages=[{

@@ -44,9 +44,7 @@ def calculate_acb_for_med_list(medications: list) -> dict:
         risk_level = "NONE"
     elif total <= 2:
         risk_level = "LOW"
-    elif total == 3:
-        risk_level = "MODERATE"
-    else:
+    elif total >= 3:
         risk_level = "HIGH"
 
     return {

@@ -117,7 +117,7 @@ Answer each question with PASS or FAIL and one sentence of reasoning:
 
     try:
         response = client.messages.create(
-            model="claude-haiku-4-5-20251001",
+            model=os.getenv("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001"),
             max_tokens=1024,
             messages=[{"role": "user", "content": prompt}],
         )
