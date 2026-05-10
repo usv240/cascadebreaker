@@ -55,7 +55,7 @@ CascadeBreaker has five modes. You can use them through the Prompt Opinion platf
 - Anthropic API key
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/usv240/cascadebreaker.git
 cd cascadebreaker
 pip install -r requirements.txt
 cp .env.example .env

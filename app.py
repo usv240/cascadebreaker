@@ -28,22 +28,49 @@ st.set_page_config(
 # ─── CSS ──────────────────────────────────────────────────────────────────────
 st.markdown("""
 <style>
-/* Global */
-[data-testid="stAppViewContainer"] { background: #0f1117; }
-[data-testid="stSidebar"] { background: #1a1d27; border-right: 1px solid #2d3149; }
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
 
-/* Drug pill cards */
+/* Global SaaS/Jira Style */
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #172b4d;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif !important;
+    color: #172b4d !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background-color: #f4f5f7;
+    color: #172b4d;
+}
+[data-testid="stSidebar"] {
+    background-color: #ffffff;
+    border-right: 1px solid #dfe1e6;
+}
+[data-testid="stSidebar"] * {
+    color: #172b4d !important;
+}
+
+/* Drug pill cards - Jira tag style */
 .drug-pill {
     display: inline-block;
-    padding: 10px 16px;
-    border-radius: 10px;
-    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 600;
     font-size: 13px;
+    font-family: 'Inter', sans-serif;
     text-align: center;
-    min-width: 110px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    min-width: auto;
+    border: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0 1px 2px rgba(9, 30, 66, 0.05);
+    transition: background 0.2s, box-shadow 0.2s;
 }
-.drug-pill-sub { font-size: 10px; opacity: 0.75; font-weight: 400; margin-top: 2px; }
+.drug-pill:hover {
+    box-shadow: 0 2px 4px rgba(9, 30, 66, 0.1);
+}
+.drug-pill-sub { font-size: 11px; opacity: 0.7; font-weight: 400; margin-top: 2px; }
 
 /* Chain arrow */
 .chain-arrow {
@@ -51,76 +78,119 @@ st.markdown("""
     align-items: center; justify-content: center;
     padding: 0 8px;
     font-size: 11px;
-    color: #aaa;
-    min-width: 80px;
+    color: #5e6c84;
+    min-width: 70px;
     text-align: center;
 }
-.chain-arrow .effect { margin-bottom: 3px; font-style: italic; font-size: 10px; color: #ccc; max-width: 90px; }
-.chain-arrow .grade-high  { color: #ff4b4b; font-weight: 700; font-size: 10px; }
-.chain-arrow .grade-mod   { color: #ffa726; font-weight: 700; font-size: 10px; }
-.chain-arrow .arrow-sym   { font-size: 22px; line-height: 1; }
+.chain-arrow .effect { margin-bottom: 2px; font-size: 11px; color: #5e6c84; max-width: 90px; line-height: 1.2; }
+.chain-arrow .grade-high  { color: #de350b; font-weight: 700; font-size: 10px; background: #ffebe6; padding: 2px 6px; border-radius: 3px; }
+.chain-arrow .grade-mod   { color: #ff991f; font-weight: 700; font-size: 10px; background: #fff0b3; padding: 2px 6px; border-radius: 3px; }
+.chain-arrow .arrow-sym   { font-size: 18px; line-height: 1; color: #8993a4; margin: 2px 0; }
 
-/* Verdict badges */
-.verdict-review-urgently { background:#ff4b4b; color:white; padding:16px 32px; border-radius:12px; font-size:24px; font-weight:900; text-align:center; letter-spacing:2px; }
-.verdict-review  { background:#ffa726; color:white; padding:16px 32px; border-radius:12px; font-size:28px; font-weight:900; text-align:center; letter-spacing:2px; }
-.verdict-ok      { background:#00c853; color:white; padding:16px 32px; border-radius:12px; font-size:28px; font-weight:900; text-align:center; letter-spacing:2px; }
+/* Verdict badges - SaaS Status Labels */
+.verdict-review-urgently { background: #ffebe6; color: #de350b; padding: 12px 24px; border-radius: 4px; font-size: 18px; font-weight: 700; text-align: center; border: 1px solid #ffbdad; }
+.verdict-review  { background: #fff0b3; color: #ff8b00; padding: 12px 24px; border-radius: 4px; font-size: 18px; font-weight: 700; text-align: center; border: 1px solid #ffe380; }
+.verdict-ok      { background: #e3fcef; color: #006644; padding: 12px 24px; border-radius: 4px; font-size: 18px; font-weight: 700; text-align: center; border: 1px solid #abf5d1; }
 
-/* Metric cards */
+/* Metric cards - Trello/Jira board card style */
 .metric-card {
-    background: #1e2130;
-    border: 1px solid #2d3149;
-    border-radius: 10px;
-    padding: 14px 18px;
-    text-align: center;
+    background: #ffffff;
+    border: 1px solid #dfe1e6;
+    border-radius: 4px;
+    padding: 12px 16px;
+    text-align: left;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    box-shadow: 0 1px 1px rgba(9, 30, 66, 0.1);
 }
-.metric-label { font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
-.metric-value { font-size: 28px; font-weight: 800; }
-.metric-sub   { font-size: 11px; color: #aaa; margin-top: 2px; }
+.metric-card:hover {
+    box-shadow: 0 4px 8px rgba(9, 30, 66, 0.08);
+    border-color: #c1c7d0;
+}
+.metric-label { font-size: 11px; font-weight: 600; color: #5e6c84; text-transform: uppercase; margin-bottom: 4px; }
+.metric-value { font-size: 24px; font-weight: 700; font-family: 'Inter', sans-serif; color: #172b4d; }
+.metric-sub   { font-size: 12px; color: #6b778c; margin-top: 2px; font-weight: 400; }
 
 /* SBAR section headers */
 .sbar-section {
-    background: #1e2130;
-    border-left: 4px solid;
-    padding: 10px 14px;
-    margin: 10px 0 4px 0;
-    border-radius: 0 6px 6px 0;
-    font-weight: 700;
+    background: #ebecf0;
+    border-left: 3px solid;
+    padding: 8px 12px;
+    margin: 12px 0 8px 0;
+    border-radius: 0 4px 4px 0;
+    font-weight: 600;
     font-size: 13px;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     text-transform: uppercase;
+    color: #172b4d;
 }
-.sbar-situation    { border-color: #ffffff; color: #ffffff; }
-.sbar-background   { border-color: #ffc107; color: #ffc107; }
-.sbar-assessment   { border-color: #00bcd4; color: #00bcd4; }
-.sbar-recommendation { border-color: #4caf50; color: #4caf50; }
-.sbar-advisory     { border-color: #666; color: #888; }
-.sbar-handoff      { border-color: #ce93d8; color: #ce93d8; }
+.sbar-situation    { border-color: #0052cc; }
+.sbar-background   { border-color: #ff991f; }
+.sbar-assessment   { border-color: #00b8d9; }
+.sbar-recommendation { border-color: #36b37e; }
+.sbar-advisory     { border-color: #5e6c84; }
+.sbar-handoff      { border-color: #6554c0; }
 
 /* Chain container */
 .chain-container {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 4px;
-    padding: 20px;
-    background: #1e2130;
-    border-radius: 12px;
-    border: 1px solid #2d3149;
-    margin: 10px 0;
+    gap: 8px;
+    padding: 16px;
+    background: #ffffff;
+    border-radius: 4px;
+    border: 1px solid #dfe1e6;
+    margin: 8px 0;
+    box-shadow: 0 1px 1px rgba(9, 30, 66, 0.1);
 }
 
 /* ACB bar */
-.acb-bar { height: 12px; border-radius: 6px; background: #2d3149; overflow: hidden; margin: 6px 0; }
-.acb-fill-high { height: 100%; background: linear-gradient(90deg, #ff4b4b, #ff1744); border-radius: 6px; transition: width 0.5s; }
-.acb-fill-mod  { height: 100%; background: linear-gradient(90deg, #ffa726, #fb8c00); border-radius: 6px; }
-.acb-fill-low  { height: 100%; background: linear-gradient(90deg, #66bb6a, #43a047); border-radius: 6px; }
+.acb-bar { height: 8px; border-radius: 4px; background: #ebecf0; overflow: hidden; margin: 8px 0; }
+.acb-fill-high { height: 100%; background: #de350b; border-radius: 4px; transition: width 0.4s; }
+.acb-fill-mod  { height: 100%; background: #ff991f; border-radius: 4px; transition: width 0.4s; }
+.acb-fill-low  { height: 100%; background: #36b37e; border-radius: 4px; transition: width 0.4s; }
 
 .handoff-box {
-    background: #1a0a2e;
-    border: 1px solid #ce93d8;
-    border-radius: 10px;
+    background: #eae6ff;
+    border: 1px solid #c0b6f2;
+    border-radius: 4px;
     padding: 16px;
-    margin: 10px 0;
+    margin: 12px 0;
+    color: #403294;
+}
+
+/* Streamlit specific overrides to make it feel premium */
+div[data-testid="stButton"] > button {
+    border-radius: 4px;
+    font-weight: 500;
+    background-color: #0052cc;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+div[data-testid="stButton"] > button:hover {
+    background-color: #0065ff;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 82, 204, 0.2);
+}
+div[data-testid="stButton"] > button:active {
+    background-color: #0747a6;
+}
+
+/* Text inputs & selects */
+div[data-baseweb="input"] > div, div[data-baseweb="select"] > div {
+    border-radius: 4px;
+    border: 2px solid #dfe1e6;
+    background-color: #fafbfc;
+    transition: border-color 0.2s;
+}
+div[data-baseweb="input"] > div:hover, div[data-baseweb="select"] > div:hover {
+    background-color: #ebecf0;
+}
+div[data-baseweb="input"]:focus-within > div, div[data-baseweb="select"]:focus-within > div {
+    border-color: #4c9aff;
+    background-color: #ffffff;
 }
 </style>
 """, unsafe_allow_html=True)
@@ -129,12 +199,12 @@ st.markdown("""
 # ─── Helpers ──────────────────────────────────────────────────────────────────
 
 DRUG_COLORS = {
-    "amlodipine":  ("#1565c0", "#90caf9"),
-    "furosemide":  ("#6a1b9a", "#ce93d8"),
-    "oxybutynin":  ("#b71c1c", "#ef9a9a"),
-    "donepezil":   ("#e65100", "#ffcc80"),
+    "amlodipine":  ("#e9f2ff", "#0052cc"), # Blue tag
+    "furosemide":  ("#eae6ff", "#403294"), # Purple tag
+    "oxybutynin":  ("#ffebe6", "#bf2600"), # Red tag
+    "donepezil":   ("#fff0b3", "#ff8b00"), # Orange/Yellow tag
 }
-DEFAULT_COLOR = ("#1b5e20", "#a5d6a7")
+DEFAULT_COLOR = ("#e3fcef", "#006644")     # Green tag
 
 EVIDENCE_CSS = {"high": "grade-high", "moderate": "grade-mod", "low": "grade-mod"}
 EVIDENCE_LABEL = {"high": "HIGH", "moderate": "MOD", "low": "LOW"}
@@ -166,7 +236,7 @@ def render_chain(meds: list, pairs: list):
             grade = p.get("evidence_grade", "").lower()
             grade_css = EVIDENCE_CSS.get(grade, "grade-mod")
             grade_lbl = EVIDENCE_LABEL.get(grade, "?")
-            color = "#ff4b4b" if grade == "high" else "#ffa726"
+            color = "#bf2600" if grade == "high" else "#ff8b00"
             parts.append(f"""
             <div class="chain-arrow">
                 <div class="effect">{effect}</div>
@@ -180,7 +250,7 @@ def render_chain(meds: list, pairs: list):
 def render_acb(score: int, level: str):
     pct = min(score / 10 * 100, 100)
     fill_cls = "acb-fill-high" if level == "HIGH" else "acb-fill-mod" if level == "MODERATE" else "acb-fill-low"
-    color = "#ff4b4b" if level == "HIGH" else "#ffa726" if level == "MODERATE" else "#66bb6a"
+    color = "#bf2600" if level == "HIGH" else "#ff8b00" if level == "MODERATE" else "#006644"
     return f"""
     <div class="metric-card">
         <div class="metric-label">Anticholinergic Burden (ACB)</div>
@@ -489,7 +559,7 @@ if mode == "🔍 Detective":
             cbs = result.get("cbs", {})
             score = cbs.get("score", 0)
             level = cbs.get("level", "UNKNOWN")
-            color = "#ff4b4b" if level == "HIGH" else "#ffa726" if level == "MODERATE" else "#66bb6a"
+            color = "#bf2600" if level == "HIGH" else "#ff8b00" if level == "MODERATE" else "#006644"
             st.markdown(f"""<div class="metric-card">
                 <div class="metric-label">Cascade Burden Score</div>
                 <div class="metric-value" style="color:{color};">{score}/10</div>
@@ -500,13 +570,13 @@ if mode == "🔍 Detective":
         with c3:
             st.markdown(f"""<div class="metric-card">
                 <div class="metric-label">Cascade-Suspected Meds</div>
-                <div class="metric-value" style="color:#ff4b4b;">{cascade_drug_count}<span style="font-size:16px;color:#888;"> / {total_drug_count}</span></div>
-                <div class="metric-sub" style="color:#ff4b4b;">{cascade_pct}% of medications</div>
+                <div class="metric-value" style="color:#bf2600;">{cascade_drug_count}<span style="font-size:16px;color:#5e6c84;"> / {total_drug_count}</span></div>
+                <div class="metric-sub" style="color:#bf2600;">{cascade_pct}% of medications</div>
             </div>""", unsafe_allow_html=True)
         with c4:
             st.markdown(f"""<div class="metric-card">
                 <div class="metric-label">Est. Annual Waste</div>
-                <div class="metric-value" style="color:#ffa726;">${est_total:,}</div>
+                <div class="metric-value" style="color:#ff8b00;">${est_total:,}</div>
                 <div class="metric-sub">unnecessary Rx + visits/yr</div>
             </div>""", unsafe_allow_html=True)
 
@@ -521,12 +591,12 @@ if mode == "🔍 Detective":
                     sev = link.get("severity", 1)
                     rev = link.get("reversibility", 1)
                     ls = link.get("link_score", sev * rev)
-                    color = "#ff4b4b" if ls >= 4 else "#ffa726" if ls >= 2 else "#66bb6a"
+                    color = "#bf2600" if ls >= 4 else "#ff8b00" if ls >= 2 else "#006644"
                     st.markdown(
-                        f'<div style="background:#151823;border-radius:6px;padding:8px 12px;margin:4px 0;display:flex;justify-content:space-between;align-items:center;">'
-                        f'<div><span style="color:#e0e0e0;font-size:13px;">{se}</span>'
-                        f'<br><span style="color:#888;font-size:11px;">Severity: {sev_labels.get(sev,sev)} · Reversibility: {rev_labels.get(rev,rev)}</span></div>'
-                        f'<span style="color:{color};font-weight:800;font-size:18px;min-width:40px;text-align:right;">{ls}pt</span>'
+                        f'<div style="background:#f4f5f7;border:1px solid #dfe1e6;border-radius:4px;padding:8px 12px;margin:4px 0;display:flex;justify-content:space-between;align-items:center;">'
+                        f'<div><span style="color:#172b4d;font-size:13px;font-weight:500;">{se}</span>'
+                        f'<br><span style="color:#5e6c84;font-size:11px;">Severity: {sev_labels.get(sev,sev)} · Reversibility: {rev_labels.get(rev,rev)}</span></div>'
+                        f'<span style="color:{color};font-weight:700;font-size:18px;min-width:40px;text-align:right;">{ls}pt</span>'
                         f'</div>',
                         unsafe_allow_html=True
                     )
@@ -537,13 +607,13 @@ if mode == "🔍 Detective":
         with c5:
             st.markdown(f"""<div class="metric-card">
                 <div class="metric-label">Tool Calls</div>
-                <div class="metric-value" style="color:#90caf9;">{result.get("tool_call_count","?")}</div>
+                <div class="metric-value" style="color:#0052cc;">{result.get("tool_call_count","?")}</div>
                 <div class="metric-sub">FHIR queries executed</div>
             </div>""", unsafe_allow_html=True)
         with c6:
             st.markdown(f"""<div class="metric-card">
                 <div class="metric-label">Analysis Runtime</div>
-                <div class="metric-value" style="color:#90caf9;">{result.get("runtime_seconds","?")}s</div>
+                <div class="metric-value" style="color:#0052cc;">{result.get("runtime_seconds","?")}s</div>
                 <div class="metric-sub">end-to-end</div>
             </div>""", unsafe_allow_html=True)
 
@@ -575,8 +645,8 @@ if mode == "🔍 Detective":
                 bar = "█" * filled + "░" * (8 - filled)
                 conf_filled = round(conf / 12.5)
                 conf_bar = "█" * conf_filled + "░" * (8 - conf_filled)
-                color = "#ff4b4b" if grade == "high" else "#ffa726" if grade == "moderate" else "#66bb6a"
-                conf_color = "#ff4b4b" if conf >= 85 else "#ffa726" if conf >= 65 else "#66bb6a"
+                color = "#bf2600" if grade == "high" else "#ff8b00" if grade == "moderate" else "#006644"
+                conf_color = "#bf2600" if conf >= 85 else "#ff8b00" if conf >= 65 else "#006644"
                 days_gap = m.get("days_gap")
                 gap_str = f"{days_gap} days between prescriptions" if days_gap is not None else "gap unknown"
                 t_start = m.get("trigger_start", "")[:7]
@@ -587,12 +657,12 @@ if mode == "🔍 Detective":
                 pop_risk = m.get("population_risk", "")
                 pop_short = pop_risk[:100] + "…" if len(pop_risk) > 100 else pop_risk
                 st.markdown(
-                    f'<div style="background:#1e2130;border:1px solid #2d3149;border-radius:10px;padding:14px 18px;margin:8px 0;">'
+                    f'<div style="background:#ffffff;border:1px solid #dfe1e6;border-radius:4px;padding:12px 16px;margin:8px 0;box-shadow:0 1px 1px rgba(9,30,66,0.05);">'
                     # Header row: drug names + bars
                     f'<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">'
-                    f'<span style="color:#fff;font-weight:800;font-size:15px;">{m["trigger"].split()[0]}</span>'
-                    f'<span style="color:#555;font-size:18px;">→</span>'
-                    f'<span style="color:#fff;font-weight:800;font-size:15px;">{m["cascade"].split()[0]}</span>'
+                    f'<span style="color:#172b4d;font-weight:600;font-size:14px;">{m["trigger"].split()[0]}</span>'
+                    f'<span style="color:#5e6c84;font-size:16px;">→</span>'
+                    f'<span style="color:#172b4d;font-weight:600;font-size:14px;">{m["cascade"].split()[0]}</span>'
                     f'<span style="flex:1"></span>'
                     f'<span style="color:{color};font-family:monospace;font-size:12px;">{bar}&nbsp;<b>{grade.upper()}</b></span>'
                     f'&nbsp;&nbsp;'
@@ -600,24 +670,24 @@ if mode == "🔍 Detective":
                     f'</div>'
                     # Detail row: side effect + temporal gap
                     f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px;">'
-                    f'<div style="background:#151823;border-radius:6px;padding:8px 10px;">'
-                    f'<div style="color:#888;font-size:10px;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;">Side Effect</div>'
-                    f'<div style="color:#e0e0e0;font-size:13px;">{m.get("side_effect","—")}</div>'
+                    f'<div style="background:#fafbfc;border:1px solid #ebecf0;border-radius:4px;padding:6px 10px;">'
+                    f'<div style="color:#5e6c84;font-size:10px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:2px;">Side Effect</div>'
+                    f'<div style="color:#172b4d;font-size:12px;">{m.get("side_effect","—")}</div>'
                     f'</div>'
-                    f'<div style="background:#151823;border-radius:6px;padding:8px 10px;">'
-                    f'<div style="color:#888;font-size:10px;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;">Temporal Gap</div>'
-                    f'<div style="color:#e0e0e0;font-size:13px;">{gap_str}'
-                    f'{"<br><span style=\\'color:#666;font-size:11px;\\'>" + date_str + "</span>" if date_str else ""}'
+                    f'<div style="background:#fafbfc;border:1px solid #ebecf0;border-radius:4px;padding:6px 10px;">'
+                    f'<div style="color:#5e6c84;font-size:10px;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:2px;">Temporal Gap</div>'
+                    f'<div style="color:#172b4d;font-size:12px;">{gap_str}'
+                    f'{"<br><span style=\\'color:#5e6c84;font-size:11px;\\'>" + date_str + "</span>" if date_str else ""}'
                     f'</div></div>'
                     f'</div>'
                     # Source row
-                    + (f'<div style="background:#151823;border-radius:6px;padding:6px 10px;margin-bottom:6px;">'
-                       f'<span style="color:#888;font-size:10px;text-transform:uppercase;letter-spacing:1px;">Source: </span>'
-                       f'<span style="color:#7986cb;font-size:12px;">{source_short}</span>'
+                    + (f'<div style="background:#fafbfc;border:1px solid #ebecf0;border-radius:4px;padding:6px 10px;margin-bottom:6px;">'
+                       f'<span style="color:#5e6c84;font-size:10px;text-transform:uppercase;letter-spacing:0.5px;">Source: </span>'
+                       f'<span style="color:#0052cc;font-size:11px;">{source_short}</span>'
                        f'</div>' if source else '')
                     # Population risk row
-                    + (f'<div style="color:#aaa;font-size:11px;border-top:1px solid #2d3149;padding-top:6px;margin-top:4px;">'
-                       f'<span style="color:#888;">Population: </span>{pop_short}'
+                    + (f'<div style="color:#5e6c84;font-size:11px;border-top:1px solid #dfe1e6;padding-top:6px;margin-top:4px;">'
+                       f'<span style="color:#5e6c84;font-weight:600;">Population: </span>{pop_short}'
                        f'</div>' if pop_short else '')
                     + f'</div>',
                     unsafe_allow_html=True,
@@ -628,16 +698,16 @@ if mode == "🔍 Detective":
         hospital_cascades = round(cascade_drug_count * 500 * 0.30 * 0.40)
         hospital_cost = round(hospital_cascades * est_total / max(cascade_drug_count, 1))
         st.markdown(
-            f'<div style="background:#1a0a2e;border:1px solid #7c4dff;border-radius:10px;padding:16px;margin:10px 0;">'
-            f'<div style="color:#ce93d8;font-weight:700;font-size:13px;letter-spacing:1px;">POPULATION IMPACT</div>'
-            f'<div style="color:#fff;margin-top:8px;font-size:14px;">'
+            f'<div style="background:#eae6ff;border:1px solid #c0b6f2;border-radius:4px;padding:16px;margin:10px 0;">'
+            f'<div style="color:#403294;font-weight:600;font-size:12px;letter-spacing:0.5px;">POPULATION IMPACT</div>'
+            f'<div style="color:#172b4d;margin-top:8px;font-size:14px;">'
             f'In a <b>500-bed hospital</b> with 30% elderly patients, '
-            f'CascadeBreaker may prevent an estimated <b style="color:#ff4b4b;">'
+            f'CascadeBreaker may prevent an estimated <b style="color:#bf2600;">'
             f'~{hospital_cascades} cascade chains/month</b> — '
-            f'saving approximately <b style="color:#ffa726;">${hospital_cost:,}/year</b> '
+            f'saving approximately <b style="color:#ff8b00;">${hospital_cost:,}/year</b> '
             f'in unnecessary medications and avoidable specialist visits.'
             f'</div>'
-            f'<div style="color:#888;font-size:11px;margin-top:6px;">'
+            f'<div style="color:#5e6c84;font-size:11px;margin-top:6px;">'
             f'Based on 39.4% cascade prevalence in older inpatients (Molist-Brunet et al., Drugs & Aging 2023)</div>'
             f'</div>',
             unsafe_allow_html=True,
@@ -689,7 +759,7 @@ elif mode == "🛡️ Guardian":
         with col_m:
             st.markdown(f"""<div class="metric-card" style="text-align:left;">
                 <div class="metric-label">Drug checked</div>
-                <div style="font-size:18px;font-weight:700;color:#fff;">{result.get('proposed_drug','?')}</div>
+                <div style="font-size:16px;font-weight:600;color:#172b4d;">{result.get('proposed_drug','?')}</div>
                 <div class="metric-sub">Indication: {result.get('indication','?')}</div>
                 <br>
                 <div class="metric-sub">Tool calls: {result.get('tool_call_count','?')} · Runtime: {result.get('runtime_seconds','?')}s</div>
@@ -759,8 +829,8 @@ elif mode == "🔄 What-If":
             level_after = "HIGH" if acb_after >= 4 else "MODERATE" if acb_after >= 3 else "LOW" if acb_after > 0 else "NONE"
             st.markdown(f"""<div class="metric-card">
                 <div class="metric-label">ACB Change if Stopped</div>
-                <div class="metric-value" style="color:#ff4b4b;">{acb_now['total_acb']}</div>
-                <div class="metric-sub">→ <span style="color:#66bb6a;font-weight:700;">{acb_after} ({level_after})</span> after stopping</div>
+                <div class="metric-value" style="color:#bf2600;">{acb_now['total_acb']}</div>
+                <div class="metric-sub">→ <span style="color:#006644;font-weight:700;">{acb_after} ({level_after})</span> after stopping</div>
             </div>""", unsafe_allow_html=True)
 
         st.divider()
@@ -793,14 +863,14 @@ elif mode == "🔄 What-If":
         if timeline:
             tl_html = '<div style="position:relative;padding-left:24px;">'
             for i, step in enumerate(timeline):
-                dot_color = "#ff4b4b" if i == 0 else "#ffa726" if i < 2 else "#66bb6a" if i == len(timeline)-1 else "#90caf9"
+                dot_color = "#bf2600" if i == 0 else "#ff8b00" if i < 2 else "#006644" if i == len(timeline)-1 else "#0052cc"
                 line = "" if i == len(timeline)-1 else '<div style="position:absolute;left:7px;top:20px;width:2px;height:40px;background:#333;"></div>'
                 tl_html += (
                     f'<div style="position:relative;margin-bottom:16px;">'
                     f'<div style="position:absolute;left:-24px;top:2px;width:14px;height:14px;border-radius:50%;background:{dot_color};"></div>'
                     f'{line}'
                     f'<span style="color:{dot_color};font-weight:700;font-size:12px;">Week {step["week"]}</span>'
-                    f'<br><span style="color:#ddd;font-size:13px;">{step["milestone"]}</span>'
+                    f'<br><span style="color:#5e6c84;font-size:13px;">{step["milestone"]}</span>'
                     f'</div>'
                 )
             tl_html += "</div>"
@@ -847,7 +917,7 @@ elif mode == "🔬 Pair Checker":
 
         if result.get("match_found"):
             grade = result.get("evidence_grade", "").lower()
-            color = "#ff4b4b" if grade == "high" else "#ffa726" if grade == "moderate" else "#66bb6a"
+            color = "#bf2600" if grade == "high" else "#ff8b00" if grade == "moderate" else "#006644"
             grade_badge = f'<span style="background:{color};color:white;padding:4px 12px;border-radius:6px;font-weight:700;font-size:14px;">{grade.upper()} EVIDENCE</span>'
 
             st.markdown("")
@@ -865,8 +935,8 @@ elif mode == "🔬 Pair Checker":
                     <div class="drug-pill-sub">{result.get("trigger_class","")}</div>
                 </div>
                 <div class="chain-arrow" style="min-width:120px;">
-                    <div class="effect" style="font-size:12px;color:#ff9999;max-width:120px;">{result.get("side_effect","")}</div>
-                    <div class="arrow-sym" style="color:#ff4b4b;font-size:28px;">&#8594;</div>
+                    <div class="effect" style="font-size:12px;color:#5e6c84;max-width:120px;">{result.get("side_effect","")}</div>
+                    <div class="arrow-sym" style="color:#bf2600;font-size:28px;">&#8594;</div>
                     <div class="grade-high" style="font-size:11px;">PRESCRIBING CASCADE</div>
                 </div>
                 <div class="drug-pill" style="background:{bg_b};color:{fg_b};font-size:16px;padding:14px 24px;">
@@ -881,12 +951,12 @@ elif mode == "🔬 Pair Checker":
             with det1:
                 st.markdown(f"""<div class="metric-card" style="text-align:left;">
                     <div class="metric-label">Side Effect Causing Cascade</div>
-                    <div style="font-size:16px;color:#ff9999;font-weight:600;margin-top:6px;">{result.get("side_effect","")}</div>
+                    <div style="font-size:16px;color:#bf2600;font-weight:600;margin-top:6px;">{result.get("side_effect","")}</div>
                 </div>""", unsafe_allow_html=True)
             with det2:
                 st.markdown(f"""<div class="metric-card" style="text-align:left;">
                     <div class="metric-label">Population Risk</div>
-                    <div style="font-size:13px;color:#aaa;margin-top:6px;">{result.get("population_risk","Not specified")}</div>
+                    <div style="font-size:13px;color:#5e6c84;margin-top:6px;">{result.get("population_risk","Not specified")}</div>
                 </div>""", unsafe_allow_html=True)
 
             st.markdown(f"**Source:** {result.get('source','')}")
@@ -932,7 +1002,7 @@ elif mode == "🔬 Pair Checker":
                     if r.get("match_found"):
                         found_any = True
                         grade = r.get("evidence_grade", "").lower()
-                        color = "#ff4b4b" if grade == "high" else "#ffa726"
+                        color = "#bf2600" if grade == "high" else "#ff8b00"
                         st.markdown(
                             f'<span style="color:{color};font-weight:700;">⚠ {drug_list[i]} → {drug_list[j]}</span>'
                             f' — {r.get("side_effect","")} ({grade.upper()})',
@@ -977,7 +1047,7 @@ elif mode == "📊 Cascade Database":
 
     for p in filtered:
         grade = p.get("evidence_grade","").lower()
-        color = "#ff4b4b" if grade == "high" else "#ffa726" if grade == "moderate" else "#aaa"
+        color = "#bf2600" if grade == "high" else "#ff8b00" if grade == "moderate" else "#5e6c84"
         grade_badge = f'<span style="background:{color};color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;">{grade.upper()}</span>'
 
         with st.expander(

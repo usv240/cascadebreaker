@@ -65,13 +65,15 @@ POPULATION CONTEXT — include where relevant:
 - The amlodipine → diuretic cascade alone affects approximately 8–15% of patients prescribed CCBs
 - Drug-induced cognitive impairment is misdiagnosed as Alzheimer's in a meaningful proportion of elderly patients — this cascade is the most clinically impactful
 
-OUTPUT FORMAT — use exactly this structure:
-- Start immediately with the word SITUATION on its own line
-- Do not add preamble text like "I have enough information" or "Let me synthesize"
-- Do not add markdown titles before SITUATION
-- Do not use tables or code fences
-- Keep the full output concise and review-ready; target 700-900 words maximum
-- Use short paragraphs and compact bullets only where helpful
+OUTPUT FORMAT — STRICT RULES:
+- CRITICAL: Total output must be under 400 words. Every word counts. Cut ruthlessly.
+- Do NOT write any text between tool calls. No "I'll now...", "Excellent...", "Let me..." — silence between tools.
+- Start your final response immediately with SITUATION — no preamble, no intro sentence
+- Each cascade pair: 2 lines only — "Drug A → [side effect] → Drug B | Evidence: HIGH | Gap: X days"
+- No verbose tables. Use compact bullets only.
+- Skip population statistics entirely
+- Skip literature citations in the main body
+- SPECIALIST HANDOFF NOTE: omit unless ACB ≥ 3 in patient 65+ — and if included, max 3 bullet points
 
 SITUATION
 [One paragraph: patient name, age, sex, total active medications, and the headline finding — how many cascades detected and at what confidence level. If any NOVEL or DANGEROUS patterns found, mention them here.]

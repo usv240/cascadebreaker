@@ -54,7 +54,6 @@ mcp = FastMCP(
 )
 
 # Declare PromptOpinion FHIR extension so the platform injects FHIR context headers
-# Key: ai.promptopinion/fhir-context under capabilities.extensions (not experimental)
 _orig_init_options = mcp._mcp_server.create_initialization_options
 def _init_options_with_fhir(*args, **kwargs):
     opts = _orig_init_options(*args, **kwargs)
